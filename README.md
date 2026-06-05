@@ -43,6 +43,7 @@ Hyperlocal lending is often plagued by two main fears: **item damage** and **tru
 * **Backend:** Node.js, Express, dotenv
 * **AI Layer:** Google GenAI SDK (`gemini-1.5-flash`)
 * **Database:** SQLite-like JSON database helper (preloaded for demo)
+* **Deployment:** Vercel (Serverless Functions + Static Frontend)
 
 ---
 
@@ -50,6 +51,8 @@ Hyperlocal lending is often plagued by two main fears: **item damage** and **tru
 
 ```
 proj2/
+├── api/
+│   └── index.js           # Vercel Serverless Function entry (wraps Express app)
 ├── backend/
 │   ├── server.js          # Express server with REST API endpoints
 │   ├── db.js              # In-memory / JSON file database management
@@ -65,6 +68,7 @@ proj2/
 │   │   └── App.jsx
 │   ├── tailwind.config.js
 │   └── package.json
+├── vercel.json            # Vercel deployment configuration
 └── README.md
 ```
 
@@ -113,6 +117,29 @@ You will need to run the backend and frontend concurrently:
   npm run dev
   ```
   *(Vite app runs on http://localhost:5173)*
+
+---
+
+## ☁️ Deploy to Vercel (Production)
+
+LendTrust is fully configured for **one-click Vercel deployment**. The frontend is served as a static Vite build, and the backend Express API runs as a **Vercel Serverless Function**.
+
+### Quick Deploy Steps
+
+1. **Push to GitHub** — Ensure the latest code is pushed to your repository.
+2. **Import on Vercel** — Go to [vercel.com](https://vercel.com), sign in with GitHub, click **"Add New → Project"**, and import your repo.
+3. **Verify Build Settings** — Vercel auto-detects these from `vercel.json`, but confirm:
+   | Setting | Value |
+   |---|---|
+   | Framework Preset | `Other` |
+   | Build Command | `cd frontend && npm run build` |
+   | Output Directory | `frontend/dist` |
+   | Install Command | `npm install && cd backend && npm install && cd ../frontend && npm install` |
+4. **Add Environment Variable** — Under **"Environment Variables"**, add:
+   - `GEMINI_API_KEY` = `your_google_gemini_api_key`
+5. **Click Deploy** 🚀
+
+> **Note:** The Vercel deployment uses an in-memory JSON database (`/tmp/db.json`). Data resets on cold starts, which is ideal for demo purposes. For production persistence, integrate a managed database like Supabase, MongoDB Atlas, or Neon.
 
 ---
 
