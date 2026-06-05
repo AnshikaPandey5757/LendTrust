@@ -3,7 +3,11 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DB_FILE = path.join(__dirname, 'db.json');
+// Vercel serverless has a read-only filesystem; use /tmp for writes
+const DB_FILE = process.env.VERCEL
+  ? '/tmp/db.json'
+  : path.join(__dirname, 'db.json');
+
 
 const INITIAL_USERS = [
   {

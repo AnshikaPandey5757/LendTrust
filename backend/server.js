@@ -542,8 +542,12 @@ app.post('/api/notifications/read', (req, res) => {
   res.json({ success: true });
 });
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-  console.log(`Preloaded SQLite-like JSON DB active.`);
-});
+// Only start HTTP server when running locally (not on Vercel serverless)
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+    console.log(`Preloaded SQLite-like JSON DB active.`);
+  });
+}
+
+export default app;
