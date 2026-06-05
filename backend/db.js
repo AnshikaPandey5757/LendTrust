@@ -9,50 +9,50 @@ const INITIAL_USERS = [
   {
     id: "user_anshika",
     name: "Anshika Pandey",
-    email: "anshika@iitb.ac.in",
+    email: "anshika@cuchd.in",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Anshika",
     trustScore: 95,
     points: 350,
     role: "user",
-    location: "IIT Bombay Staff Quarters, Powai",
+    location: "Chandigarh University Staff Quarters, Campus",
     coordinates: { lat: 19.1350, lng: 72.9150 },
     verification: {
       phone: { verified: true, date: "2026-05-15" },
       email: { verified: true, date: "2026-05-15" },
       govId: { verified: true, type: "Aadhaar Card", date: "2026-05-16" },
       selfie: { verified: true, date: "2026-05-16" },
-      college: { verified: true, collegeName: "IIT Bombay", rollNo: "22B1234", date: "2026-05-17" }
+      college: { verified: true, collegeName: "Chandigarh University", rollNo: "22B1234", date: "2026-05-17" }
     },
     verificationHistory: [
       { action: "Phone OTP Completed", points: 10, date: "2026-05-15" },
       { action: "Email Verified", points: 5, date: "2026-05-15" },
       { action: "Aadhaar Gov ID Approved", points: 30, date: "2026-05-16" },
       { action: "Webcam Selfie Matching Completed", points: 20, date: "2026-05-16" },
-      { action: "IIT Bombay Roll verification", points: 30, date: "2026-05-17" }
+      { action: "Chandigarh University Roll verification", points: 30, date: "2026-05-17" }
     ]
   },
   {
     id: "user_karan",
     name: "Karan Malhotra",
-    email: "karan.malhotra@iitb.ac.in",
+    email: "karan.malhotra@cuchd.in",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Karan",
     trustScore: 88,
     points: 120,
     role: "user",
-    location: "IIT Bombay Hostel 3, Powai",
+    location: "Chandigarh University Hostel Block C, Powai",
     coordinates: { lat: 19.1315, lng: 72.9125 },
     verification: {
       phone: { verified: true, date: "2026-05-10" },
       email: { verified: true, date: "2026-05-10" },
       govId: { verified: true, type: "Driver's License", date: "2026-05-12" },
       selfie: { verified: false, date: null },
-      college: { verified: true, collegeName: "IIT Bombay", rollNo: "21B3045", date: "2026-05-11" }
+      college: { verified: true, collegeName: "Chandigarh University", rollNo: "21B3045", date: "2026-05-11" }
     },
     verificationHistory: [
       { action: "Phone OTP Completed", points: 10, date: "2026-05-10" },
       { action: "Email Verified", points: 5, date: "2026-05-10" },
       { action: "Driver's License Approved", points: 30, date: "2026-05-12" },
-      { action: "IIT Bombay Roll verification", points: 30, date: "2026-05-11" }
+      { action: "Chandigarh University Roll verification", points: 30, date: "2026-05-11" }
     ]
   },
   {
@@ -93,7 +93,7 @@ const INITIAL_ITEMS = [
     replacementValue: 1200,
     radius: 3,
     availability: "Available",
-    location: "IIT Bombay Hostel 3, Powai",
+    location: "Chandigarh University Hostel Block C, Powai",
     coordinates: { lat: 19.1315, lng: 72.9125 },
     image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     tags: ["camera", "dslr", "lens", "photography"],
@@ -119,7 +119,7 @@ const INITIAL_ITEMS = [
     replacementValue: 600,
     radius: 5,
     availability: "Available",
-    location: "IIT Bombay Hostel 3, Powai",
+    location: "Chandigarh University Hostel Block C, Powai",
     coordinates: { lat: 19.1315, lng: 72.9125 },
     image: "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=80",
     tags: ["projector", "cinema", "movie", "gaming"],
@@ -171,7 +171,7 @@ const INITIAL_ITEMS = [
     replacementValue: 120,
     radius: 10,
     availability: "Available",
-    location: "IIT Bombay Hostel 3, Powai",
+    location: "Chandigarh University Hostel Block C, Powai",
     coordinates: { lat: 19.1315, lng: 72.9125 },
     image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80",
     tags: ["camping", "tent", "trekking", "outdoor"],
@@ -221,7 +221,7 @@ const INITIAL_ITEMS = [
     replacementValue: 150,
     radius: 3,
     availability: "Available",
-    location: "IIT Bombay Staff Quarters, Powai",
+    location: "Chandigarh University Staff Quarters, Campus",
     coordinates: { lat: 19.1350, lng: 72.9150 },
     image: "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80",
     tags: ["tools", "polisher", "car-care", "diy"],
@@ -276,7 +276,7 @@ const INITIAL_CHATS = [
     messages: [
       { senderId: "user_karan", text: "Hi Anshika, are you still interested in renting the Sony DSLR camera this weekend?", timestamp: "2026-06-03T18:30:00Z" },
       { senderId: "user_anshika", text: "Yes! I need it for a project shoot at the campus lake on Friday. Is the battery fully charged?", timestamp: "2026-06-03T18:32:00Z" },
-      { senderId: "user_karan", text: "Absolutely, I have two batteries and both will be 100% charged. We can meet up near the Hostel 3 gate for exchange.", timestamp: "2026-06-03T18:35:00Z" }
+      { senderId: "user_karan", text: "Absolutely, I have two batteries and both will be 100% charged. We can meet up near the Hostel Block C gate for exchange.", timestamp: "2026-06-03T18:35:00Z" }
     ]
   }
 ];
@@ -286,7 +286,7 @@ const INITIAL_NOTIFICATIONS = [
     id: "notif_1",
     userId: "user_anshika",
     title: "Verification Complete!",
-    description: "Your College Verification (IIT Bombay) has been approved. +30 Trust Points added. Trust score raised to 95.",
+    description: "Your College Verification (Chandigarh University) has been approved. +30 Trust Points added. Trust score raised to 95.",
     type: "success",
     read: false,
     timestamp: "2026-05-17T10:00:00Z"

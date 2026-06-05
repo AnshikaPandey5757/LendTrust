@@ -7,7 +7,7 @@ export default function Discovery({ onSelectItem }) {
   const { items, currentUser } = useApp();
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [communityScope, setCommunityScope] = useState('All'); // All | IITB | Powai
+  const [communityScope, setCommunityScope] = useState('All'); // All | CU | Powai
 
   const categories = ['All', 'Electronics', 'Household', 'Tools', 'Books'];
 
@@ -22,7 +22,7 @@ export default function Discovery({ onSelectItem }) {
 
     // 3. Community Scope
     let matchesCommunity = true;
-    if (communityScope === 'IITB') {
+    if (communityScope === 'CU') {
       matchesCommunity = item.location.toLowerCase().includes('iit');
     } else if (communityScope === 'Powai') {
       matchesCommunity = item.location.toLowerCase().includes('hiranandani') || item.location.toLowerCase().includes('plaza');
@@ -63,7 +63,7 @@ export default function Discovery({ onSelectItem }) {
             className="bg-slate-900 border border-slate-700/60 rounded-xl px-4 py-2 text-xs text-slate-300 font-medium focus:outline-none focus:border-brand-primary"
           >
             <option value="All">🌐 All Locality Radius</option>
-            <option value="IITB">🏫 IIT Bombay Campus</option>
+            <option value="CU">🏫 Chandigarh University Campus</option>
             <option value="Powai">🏢 Powai Societies</option>
           </select>
         </div>

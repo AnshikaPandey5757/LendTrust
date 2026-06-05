@@ -361,7 +361,7 @@ export default function ItemDetail({ itemId, onBack, onGoToTab }) {
                   {/* Location Coordinate Recommendation */}
                   <div className="border border-brand-accent/20 bg-brand-accent/5 rounded-lg p-3 flex flex-col gap-1.5 text-xs text-slate-300">
                     <p className="font-bold text-brand-accent flex items-center gap-1">📍 Recommended Safe Exchange Point:</p>
-                    <p className="font-semibold text-slate-200">{item.location.includes('Hostel 3') ? 'IIT Bombay Hostel 3 Security Desk' : 'IIT Bombay Staff Quarters security cabin'}</p>
+                    <p className="font-semibold text-slate-200">{item.location.includes('Hostel Block C') ? 'Chandigarh University Hostel Block C Security Desk' : 'Chandigarh University Staff Quarters security cabin'}</p>
                     <p className="text-[10px] text-slate-400 leading-normal border-t border-brand-border/20 pt-1.5 mt-1">
                       Campus security guards are stationed here 24/7 with CCTV coverage. Do not perform physical exchanges in remote or unlit spots.
                     </p>

@@ -7,7 +7,7 @@ export default function TrustProfile() {
 
   const [activeStep, setActiveStep] = useState(null); // null | govId | selfie | college
   const [govIdType, setGovIdType] = useState('Aadhaar Card');
-  const [collegeName, setCollegeName] = useState('IIT Bombay');
+  const [collegeName, setCollegeName] = useState('Chandigarh University');
   const [rollNo, setRollNo] = useState('');
   
   // Selfie simulation states
@@ -396,7 +396,7 @@ export default function TrustProfile() {
                       onChange={(e) => setCollegeName(e.target.value)}
                       className="bg-slate-950 border border-slate-700 rounded px-2.5 py-1.5 text-xs text-slate-300 focus:outline-none"
                     >
-                      <option>IIT Bombay</option>
+                      <option>Chandigarh University</option>
                       <option>Bandra Residency Society</option>
                       <option>Hostel Block C</option>
                     </select>

@@ -6,10 +6,10 @@ export default function SafeExchangeMap({ items, onSelectItem, filterCategory = 
   const mapInstanceRef = useRef(null);
   const markersLayerRef = useRef(null);
 
-  // Safe Meetup Zones in Powai / IIT Bombay
+  // Safe Meetup Zones in Powai / Chandigarh University
   const safeMeetupZones = [
-    { name: "IIT Bombay Main Gate Security Office", lat: 19.1250, lng: 72.9160, desc: "24/7 CCTV surveillance, campus security personnel present." },
-    { name: "Hostel 3 Common Room Lounge", lat: 19.1315, lng: 72.9125, desc: "Access-controlled hostel lounge, student monitors present." },
+    { name: "Chandigarh University Main Gate Security Office", lat: 19.1250, lng: 72.9160, desc: "24/7 CCTV surveillance, campus security personnel present." },
+    { name: "Hostel Block C Common Room Lounge", lat: 19.1315, lng: 72.9125, desc: "Access-controlled hostel lounge, student monitors present." },
     { name: "Hiranandani Clubhouse Gate", lat: 19.1190, lng: 72.9080, desc: "Secured apartment complex gates with visitor registration." },
     { name: "Starbucks Powai Galleria", lat: 19.1205, lng: 72.9065, desc: "Busy public coffee shop. Recommended for high-value exchanges." }
   ];
@@ -17,7 +17,7 @@ export default function SafeExchangeMap({ items, onSelectItem, filterCategory = 
   useEffect(() => {
     if (!mapContainerRef.current) return;
 
-    // Initialize map centered at Powai / IIT Bombay
+    // Initialize map centered at Powai / Chandigarh University
     const map = L.map(mapContainerRef.current, {
       center: [19.1280, 72.9120],
       zoom: 14,

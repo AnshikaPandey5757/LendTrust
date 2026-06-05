@@ -3,12 +3,12 @@
     {
       "id": "user_anshika",
       "name": "Anshika Pandey",
-      "email": "anshika@iitb.ac.in",
+      "email": "anshika@cuchd.in",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anshika",
       "trustScore": 95,
-      "points": 350,
+      "points": 365,
       "role": "user",
-      "location": "IIT Bombay Staff Quarters, Powai",
+      "location": "Chandigarh University Staff Quarters, Campus",
       "coordinates": {
         "lat": 19.135,
         "lng": 72.915
@@ -33,7 +33,7 @@
         },
         "college": {
           "verified": true,
-          "collegeName": "IIT Bombay",
+          "collegeName": "Chandigarh University",
           "rollNo": "22B1234",
           "date": "2026-05-17"
         }
@@ -60,21 +60,26 @@
           "date": "2026-05-16"
         },
         {
-          "action": "IIT Bombay Roll verification",
+          "action": "Chandigarh University Roll verification",
           "points": 30,
           "date": "2026-05-17"
+        },
+        {
+          "action": "Listed \"DSLR camera\" for lending",
+          "points": 15,
+          "date": "2026-06-05"
         }
       ]
     },
     {
       "id": "user_karan",
       "name": "Karan Malhotra",
-      "email": "karan.malhotra@iitb.ac.in",
+      "email": "karan.malhotra@cuchd.in",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Karan",
       "trustScore": 88,
       "points": 120,
       "role": "user",
-      "location": "IIT Bombay Hostel 3, Powai",
+      "location": "Chandigarh University Hostel Block C, Powai",
       "coordinates": {
         "lat": 19.1315,
         "lng": 72.9125
@@ -99,7 +104,7 @@
         },
         "college": {
           "verified": true,
-          "collegeName": "IIT Bombay",
+          "collegeName": "Chandigarh University",
           "rollNo": "21B3045",
           "date": "2026-05-11"
         }
@@ -121,7 +126,7 @@
           "date": "2026-05-12"
         },
         {
-          "action": "IIT Bombay Roll verification",
+          "action": "Chandigarh University Roll verification",
           "points": 30,
           "date": "2026-05-11"
         }
@@ -193,7 +198,7 @@
       "replacementValue": 1200,
       "radius": 3,
       "availability": "Available",
-      "location": "IIT Bombay Hostel 3, Powai",
+      "location": "Chandigarh University Hostel Block C, Powai",
       "coordinates": {
         "lat": 19.1315,
         "lng": 72.9125
@@ -232,7 +237,7 @@
       "replacementValue": 600,
       "radius": 5,
       "availability": "Available",
-      "location": "IIT Bombay Hostel 3, Powai",
+      "location": "Chandigarh University Hostel Block C, Powai",
       "coordinates": {
         "lat": 19.1315,
         "lng": 72.9125
@@ -310,7 +315,7 @@
       "replacementValue": 120,
       "radius": 10,
       "availability": "Available",
-      "location": "IIT Bombay Hostel 3, Powai",
+      "location": "Chandigarh University Hostel Block C, Powai",
       "coordinates": {
         "lat": 19.1315,
         "lng": 72.9125
@@ -381,7 +386,7 @@
       "replacementValue": 150,
       "radius": 3,
       "availability": "Available",
-      "location": "IIT Bombay Staff Quarters, Powai",
+      "location": "Chandigarh University Staff Quarters, Campus",
       "coordinates": {
         "lat": 19.135,
         "lng": 72.915
@@ -405,6 +410,36 @@
         ],
         "serialNumber": "DEWALT-DA-88401",
         "createdAt": "2026-05-20"
+      }
+    },
+    {
+      "id": "item_1780684538451",
+      "title": "DSLR camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-205625",
+        "createdAt": "2026-06-05"
       }
     }
   ],
@@ -460,7 +495,7 @@
         },
         {
           "senderId": "user_karan",
-          "text": "Absolutely, I have two batteries and both will be 100% charged. We can meet up near the Hostel 3 gate for exchange.",
+          "text": "Absolutely, I have two batteries and both will be 100% charged. We can meet up near the Hostel Block C gate for exchange.",
           "timestamp": "2026-06-03T18:35:00Z"
         }
       ]
@@ -471,7 +506,7 @@
       "id": "notif_1",
       "userId": "user_anshika",
       "title": "Verification Complete!",
-      "description": "Your College Verification (IIT Bombay) has been approved. +30 Trust Points added. Trust score raised to 95.",
+      "description": "Your College Verification (Chandigarh University) has been approved. +30 Trust Points added. Trust score raised to 95.",
       "type": "success",
       "read": true,
       "timestamp": "2026-05-17T10:00:00Z"

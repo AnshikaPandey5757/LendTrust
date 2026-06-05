@@ -19,7 +19,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
   const [deposit, setDeposit] = useState('');
   const [replacementValue, setReplacementValue] = useState('');
   const [radius, setRadius] = useState('3');
-  const [location, setLocation] = useState(currentUser?.location || 'IIT Bombay Staff Quarters, Powai');
+  const [location, setLocation] = useState(currentUser?.location || 'Chandigarh University Staff Quarters, Campus');
   const [selectedImagePreset, setSelectedImagePreset] = useState('camera');
 
   const [isValuing, setIsValuing] = useState(false);
