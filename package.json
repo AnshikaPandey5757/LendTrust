@@ -1,0 +1,14 @@
+{
+  "name": "lendtrust-monorepo",
+  "version": "1.0.0",
+  "description": "Secure Hyperlocal Lending Platform",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
