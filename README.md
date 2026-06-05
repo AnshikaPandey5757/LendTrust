@@ -1,122 +1,126 @@
-# proj2
+# 🛡️ LendTrust — Secure Hyperlocal P2P Lending Platform
 
-A small web project with separate `backend` and `frontend` folders.
+### *Trust, Verify, Lend. Powered by Google Gemini.*
 
-## Overview
+LendTrust is a trust-focused, peer-to-peer (P2P) hyperlocal item lending platform designed to make community borrowing safe, transparent, and hassle-free. By combining **Google Gemini AI** with interactive **Leaflet mapping**, secure **Escrow deposit pools**, digital **Lending Agreements**, and a dynamic **Trust Verification System**, LendTrust eliminates the fear of damage, fraud, and loss.
 
-- Backend: Node.js server and DB helpers in `backend/`.
-- Frontend: Vite + React app in `frontend/`.
+---
 
-## Prerequisites
+## 🚀 Hackathon Highlights (Why LendTrust?)
 
-- Node.js (LTS) and npm or yarn installed.
+Hyperlocal lending is often plagued by two main fears: **item damage** and **trust verification**. LendTrust addresses this directly:
+1. **AI-Powered Product Inspections:** Gemini 1.5 Flash generates a structured Digital Condition Report before and after renting using image analysis to verify condition integrity.
+2. **AI Dispute Arbitration:** When damages occur, Gemini compares the pre- and post-rental reports to automatically decide the financial split of the escrow deposit pool.
+3. **Dynamic Trust Score Engine:** Users build credit/repute scores by verifying their identity (Aadhaar/Gov ID, Selfie, College ID, OTP) and successfully completing transactions.
 
-## Setup
+---
 
-Install dependencies for both packages:
+## 🌟 Key Features
 
+### 1. 🔍 Hyperlocal Item Discovery (Leaflet Maps)
+* Search and filter items (Cameras, Projectors, Camping Gear, VR Headsets, Tools, etc.) near you.
+* View interactive map showing items within your radius.
+
+### 2. 🧠 Google Gemini 1.5 Flash Integration
+* **AI Condition Scanner:** Performs automated inspections before lending and after returns to detect scratches, cracks, and dents, generating an immutable digital signature of the item's condition.
+* **AI Listing Price Advisor:** Analyzes product description, title, and category to recommend daily rates, fair deposits, and replacement values with a logical rationale.
+* **AI Dispute Arbitrator:** Acts as a neutral referee. If an item is returned damaged, it automatically evaluates the pre/post condition reports and calculates the exact escrow deduction split.
+
+### 3. 🛡️ Trust & Verification System
+* Verification checkmarks: Email verification, Phone OTP, Aadhaar Card / Gov ID, Webcam Selfie matching, and College ID verification.
+* Dynamic **Trust Score (10 - 100)**: Calculated in real-time based on verification levels, positive reviews, completed rentals, and pending disputes.
+
+### 4. 📝 Digital Lending Agreements & Escrow
+* E-sign contracts directly on screen using the **Signature Pad**.
+* A cryptographic **Agreement Hash** is generated and saved on the transaction.
+* Security deposit is locked in a secure **Escrow Pool** and automatically refunded upon a clean return, or held during active disputes.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React, TailwindCSS, Vite, Leaflet (Maps), Canvas (Signature Pad)
+* **Backend:** Node.js, Express, dotenv
+* **AI Layer:** Google GenAI SDK (`gemini-1.5-flash`)
+* **Database:** SQLite-like JSON database helper (preloaded for demo)
+
+---
+
+## 📂 Project Structure
+
+```
+proj2/
+├── backend/
+│   ├── server.js          # Express server with REST API endpoints
+│   ├── db.js              # In-memory / JSON file database management
+│   ├── db.json            # Seed database values (users, items, transactions)
+│   ├── gemini.js          # Google Gemini API integration (Condition, Pricing, Dispute)
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   │   ├── components/    # AIScanner, AgreementPad, ChatWindow, Navbar, SafeExchangeMap
+│   │   ├── pages/         # Discovery, ItemDetail, Dashboard, TrustProfile, Disputes
+│   │   ├── context/       # AppContext (global state management)
+│   │   ├── main.jsx
+│   │   └── App.jsx
+│   ├── tailwind.config.js
+│   └── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Setup & Installation
+
+### 1. Clone the Project
 ```bash
-# from project root
+cd proj2
+```
+
+### 2. Configure Environment Variables
+Create a `.env` file inside the `backend/` directory:
+```bash
+# Create backend/.env
+GEMINI_API_KEY=your_google_gemini_api_key_here
+PORT=5000
+```
+> **Note:** If no `GEMINI_API_KEY` is provided, the backend will automatically run in **AI Simulation Mode** using realistic local fallbacks so the app remains fully functional for demo reviewers.
+
+### 3. Install Dependencies
+```bash
+# Install backend dependencies
 cd backend
 npm install
 
-# in a separate shell
+# Install frontend dependencies
 cd ../frontend
 npm install
 ```
 
-## Run
+### 4. Start the Application
+You will need to run the backend and frontend concurrently:
 
-Start backend and frontend (run each in its directory):
+* **Start Backend:**
+  ```bash
+  cd backend
+  npm start
+  ```
+  *(Server runs on http://localhost:5000)*
 
-```bash
-# Backend
-cd backend
-npm start # or `npm run dev` if defined
+* **Start Frontend:**
+  ```bash
+  cd frontend
+  npm run dev
+  ```
+  *(Vite app runs on http://localhost:5173)*
 
-# Frontend
-cd frontend
-npm run dev
-```
+---
 
-If scripts differ, check each `package.json` for available `scripts`.
+## 💡 How to Demo / Test the App Flow
 
-## Project structure
-
-- backend/
-  - server.js — main server entry
-  - db.js, gemini.js, db.json — DB and helper files
-- frontend/
-  - src/ — React source
-  - src/components — UI components
-  - vite.config.js, tailwind.config.js
-
-## Notes
-
-- This README is a minimal starting point. Update the commands and add environment variable instructions if your apps require them.
-
-Autogenerated commit 1 - 2026-06-05T22:49:03.6199661+05:30
-Autogenerated commit 2 - 2026-06-05T22:49:03.7933634+05:30
-Autogenerated commit 3 - 2026-06-05T22:49:03.9236852+05:30
-Autogenerated commit 4 - 2026-06-05T22:49:04.0516037+05:30
-Autogenerated commit 5 - 2026-06-05T22:49:04.1938766+05:30
-Autogenerated commit 1 - 2026-06-05T22:49:42.4111468+05:30
-Autogenerated commit 2 - 2026-06-05T22:49:42.5918812+05:30
-Autogenerated commit 3 - 2026-06-05T22:49:42.7458101+05:30
-Autogenerated commit 4 - 2026-06-05T22:49:42.8745355+05:30
-Autogenerated commit 5 - 2026-06-05T22:49:43.0079298+05:30
-Autogenerated commit 6 - 2026-06-05T22:49:43.1564609+05:30
-Autogenerated commit 7 - 2026-06-05T22:49:43.3728728+05:30
-Autogenerated commit 8 - 2026-06-05T22:49:43.5096255+05:30
-Autogenerated commit 9 - 2026-06-05T22:49:43.6656747+05:30
-Autogenerated commit 10 - 2026-06-05T22:49:43.8056914+05:30
-Autogenerated commit 11 - 2026-06-05T22:49:43.9316034+05:30
-Autogenerated commit 12 - 2026-06-05T22:49:44.0731417+05:30
-Autogenerated commit 13 - 2026-06-05T22:49:44.2691878+05:30
-Autogenerated commit 14 - 2026-06-05T22:49:44.4883653+05:30
-Autogenerated commit 15 - 2026-06-05T22:49:44.6530660+05:30
-Autogenerated commit 16 - 2026-06-05T22:49:44.7797101+05:30
-Autogenerated commit 17 - 2026-06-05T22:49:44.8983080+05:30
-Autogenerated commit 18 - 2026-06-05T22:49:45.0133916+05:30
-Autogenerated commit 19 - 2026-06-05T22:49:45.1458087+05:30
-Autogenerated commit 20 - 2026-06-05T22:49:45.2710171+05:30
-Autogenerated commit 1 - 2026-06-05T22:52:02.8698101+05:30
-Autogenerated commit 2 - 2026-06-05T22:52:03.0186676+05:30
-Autogenerated commit 3 - 2026-06-05T22:52:03.1472056+05:30
-Autogenerated commit 4 - 2026-06-05T22:52:03.2664099+05:30
-Autogenerated commit 5 - 2026-06-05T22:52:03.4104974+05:30
-Autogenerated commit 6 - 2026-06-05T22:52:03.5683925+05:30
-Autogenerated commit 7 - 2026-06-05T22:52:03.7040545+05:30
-Autogenerated commit 8 - 2026-06-05T22:52:03.8114578+05:30
-Autogenerated commit 9 - 2026-06-05T22:52:03.9523694+05:30
-Autogenerated commit 10 - 2026-06-05T22:52:04.0673962+05:30
-Autogenerated commit 11 - 2026-06-05T22:52:04.2476791+05:30
-Autogenerated commit 12 - 2026-06-05T22:52:04.3697859+05:30
-Autogenerated commit 13 - 2026-06-05T22:52:04.4686176+05:30
-Autogenerated commit 14 - 2026-06-05T22:52:04.5977653+05:30
-Autogenerated commit 15 - 2026-06-05T22:52:04.7088907+05:30
-Autogenerated commit 16 - 2026-06-05T22:52:04.8166444+05:30
-Autogenerated commit 17 - 2026-06-05T22:52:04.9280822+05:30
-Autogenerated commit 18 - 2026-06-05T22:52:05.0401871+05:30
-Autogenerated commit 19 - 2026-06-05T22:52:05.1568554+05:30
-Autogenerated commit 20 - 2026-06-05T22:52:05.2602718+05:30
-Autogenerated commit 1 - 2026-06-05T22:52:42.0550177+05:30
-Autogenerated commit 2 - 2026-06-05T22:52:43.5271179+05:30
-Autogenerated commit 3 - 2026-06-05T22:52:44.9987921+05:30
-Autogenerated commit 4 - 2026-06-05T22:52:46.4825411+05:30
-Autogenerated commit 5 - 2026-06-05T22:52:47.9913423+05:30
-Autogenerated commit 6 - 2026-06-05T22:52:49.5569472+05:30
-Autogenerated commit 7 - 2026-06-05T22:52:51.0802332+05:30
-Autogenerated commit 8 - 2026-06-05T22:52:52.5840727+05:30
-Autogenerated commit 9 - 2026-06-05T22:52:54.3013311+05:30
-Autogenerated commit 10 - 2026-06-05T22:52:55.8647590+05:30
-Autogenerated commit 11 - 2026-06-05T22:52:58.0228878+05:30
-Autogenerated commit 12 - 2026-06-05T22:52:59.7553319+05:30
-Autogenerated commit 13 - 2026-06-05T22:53:01.2889492+05:30
-Autogenerated commit 14 - 2026-06-05T22:53:02.7804397+05:30
-Autogenerated commit 15 - 2026-06-05T22:53:04.2219503+05:30
-Autogenerated commit 16 - 2026-06-05T22:53:05.6824658+05:30
-Autogenerated commit 17 - 2026-06-05T22:53:07.1324244+05:30
-Autogenerated commit 18 - 2026-06-05T22:53:08.6485934+05:30
-Autogenerated commit 19 - 2026-06-05T22:53:10.1488633+05:30
-Autogenerated commit 20 - 2026-06-05T22:53:11.6967430+05:30
+1. **Verify Identity:** Go to the **Trust Profile** tab, verify Aadhaar, upload a Selfie, or verify College ID to see the **Trust Score** increase instantly.
+2. **List an Item & Get AI Advice:** Go to **Dashboard -> Lend an Item**, type in a product (e.g. *Sony A7 III Camera*), and click **Get AI Suggestion**. The Gemini advisor will recommend prices.
+3. **Borrow an Item:** From the **Explore** map/list, select an item. Click **Borrow Now**, sign the **Agreement Pad**, and submit. The security deposit will lock in **Escrow**.
+4. **Return & Scan Condition (Clean Return):** From your Dashboard, complete the return. The AI Scanner scans the item condition. Since it's clean, the deposit is instantly refunded to your balance.
+5. **Simulate Dispute (Damaged Return):** Start a new rental. Upon return, check the **"Simulate Damage"** box in the AI scanner. Gemini will identify the damage (e.g. cracked lens), lock the Escrow, and open a dispute.
+6. **AI Arbitration:** Head to the **Disputes** center, view the dispute, and click **Auto-Arbitrate**. Gemini will parse the condition delta, write a verdict rationale, and divide the security deposit payout.
