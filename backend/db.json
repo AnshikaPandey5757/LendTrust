@@ -6,7 +6,7 @@
       "email": "anshika@cuchd.in",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anshika",
       "trustScore": 95,
-      "points": 365,
+      "points": 410,
       "role": "user",
       "location": "Chandigarh University Staff Quarters, Campus",
       "coordinates": {
@@ -66,6 +66,21 @@
         },
         {
           "action": "Listed \"DSLR camera\" for lending",
+          "points": 15,
+          "date": "2026-06-05"
+        },
+        {
+          "action": "Listed \"dslr camera\" for lending",
+          "points": 15,
+          "date": "2026-06-05"
+        },
+        {
+          "action": "Listed \"dslr camera\" for lending",
+          "points": 15,
+          "date": "2026-06-05"
+        },
+        {
+          "action": "Listed \"dslr camera\" for lending",
           "points": 15,
           "date": "2026-06-05"
         }
@@ -439,6 +454,96 @@
         "overallScore": 10,
         "defects": [],
         "serialNumber": "SN-205625",
+        "createdAt": "2026-06-05"
+      }
+    },
+    {
+      "id": "item_1780686683191",
+      "title": "dslr camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 15,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-225237",
+        "createdAt": "2026-06-05"
+      }
+    },
+    {
+      "id": "item_1780688040599",
+      "title": "dslr camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-699513",
+        "createdAt": "2026-06-05"
+      }
+    },
+    {
+      "id": "item_1780689321289",
+      "title": "dslr camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-264269",
         "createdAt": "2026-06-05"
       }
     }
