@@ -262,7 +262,7 @@ export default function Discovery({ onSelectItem, onOpenMap, onGoToTab }) {
               <button
                 key={tag}
                 onClick={() => handleQuickSearch(tag)}
-                className="px-3 py-1.5 rounded-lg bg-slate-800/65 hover:bg-slate-700/75 border border-white/10 text-slate-200 hover:text-white transition-colors backdrop-blur-sm"
+                className="px-3 py-1.5 rounded-lg bg-zinc-900/80 hover:bg-zinc-800 border border-white/10 text-zinc-200 hover:text-white transition-colors backdrop-blur-sm"
               >
                 {tag}
               </button>
@@ -274,7 +274,7 @@ export default function Discovery({ onSelectItem, onOpenMap, onGoToTab }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.36 }}
-            className="w-full max-w-xl h-10 px-4 rounded-full bg-slate-900/70 backdrop-blur-md border border-white/[0.1] flex items-center justify-center gap-2.5 overflow-hidden"
+            className="w-full max-w-xl h-10 px-4 rounded-full bg-zinc-950/85 backdrop-blur-md border border-white/[0.12] flex items-center justify-center gap-2.5 overflow-hidden"
           >
             <span className="w-2 h-2 rounded-full bg-brand-accent animate-pulse shrink-0" />
             <AnimatePresence mode="wait">
@@ -678,7 +678,7 @@ export default function Discovery({ onSelectItem, onOpenMap, onGoToTab }) {
               {/* Subtle animated live laser sweep */}
               <div className="absolute inset-0 scanner-grid opacity-55 pointer-events-none" />
               <div className="scanner-laser pointer-events-none" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#080d1a] via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent pointer-events-none" />
 
               <div className="absolute bottom-4 left-4 right-4 glass-heavy rounded-2xl p-4 border border-brand-accent/30 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
@@ -713,7 +713,7 @@ export default function Discovery({ onSelectItem, onOpenMap, onGoToTab }) {
               alt="Dark isometric neighborhood map with glowing emerald safe exchange zones"
               className="w-full h-[320px] sm:h-[360px] object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#080d1a] via-[#080d1a]/85 to-[#080d1a]/25" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/25" />
 
             <div className="absolute inset-0 p-7 sm:p-12 flex flex-col justify-center max-w-2xl">
               <div className="inline-flex items-center gap-2 w-fit px-3 py-1 rounded-full bg-brand-accent/15 border border-brand-accent/35 text-xs font-semibold text-emerald-300 mb-4">
