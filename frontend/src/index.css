@@ -5,34 +5,34 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #080d1a;
+    background-color: #000000;
   }
 
   body {
-    background-color: #080d1a;
-    color: #f1f5f9;
+    background-color: #000000;
+    color: #f4f4f5;
   }
 }
 
-/* ---------- Glass & Surface Tokens ---------- */
+/* ---------- Glass & Surface Tokens (Pure Black Obsidian) ---------- */
 .glass {
-  background: rgba(16, 23, 38, 0.72);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(12, 12, 18, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .glass-heavy {
-  background: rgba(10, 15, 28, 0.92);
+  background: rgba(8, 8, 12, 0.9);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .glass-premium {
-  background: radial-gradient(120% 120% at 50% 10%, rgba(20, 27, 45, 0.88) 0%, rgba(8, 13, 26, 0.98) 100%);
+  background: radial-gradient(120% 120% at 50% 0%, rgba(22, 22, 34, 0.9) 0%, rgba(5, 5, 8, 0.98) 100%);
   border: 1px solid rgba(99, 102, 241, 0.22);
-  box-shadow: 0 18px 50px -12px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 20px 60px -15px rgba(0, 0, 0, 0.85);
 }
 
 .bg-dot-grid {
@@ -343,10 +343,10 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #080d1a;
+  background: #000000;
 }
 ::-webkit-scrollbar-thumb {
-  background: #22314d;
+  background: #27273a;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {

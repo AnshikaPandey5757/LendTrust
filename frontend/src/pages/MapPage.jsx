@@ -73,7 +73,7 @@ export default function MapPage({ onSelectItem }) {
       <aside
         className={`${
           mobileView === 'list' ? 'flex' : 'hidden'
-        } lg:flex flex-col w-full lg:w-[380px] xl:w-[410px] h-full shrink-0 border-r border-brand-border/50 bg-[#0b1120] z-20`}
+        } lg:flex flex-col w-full lg:w-[380px] xl:w-[410px] h-full shrink-0 border-r border-brand-border/60 bg-[#050508] z-20`}
       >
         {/* Sidebar Header */}
         <div className="p-4 border-b border-brand-border/40 flex flex-col gap-3">

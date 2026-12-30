@@ -8,10 +8,10 @@ export default {
     extend: {
       colors: {
         brand: {
-          dark: '#080d1a',
-          panel: '#101726',
-          panelLight: '#1b253b',
-          border: '#22314d',
+          dark: '#000000',
+          panel: '#0a0a0f',
+          panelLight: '#13131c',
+          border: '#1f1f2e',
           primary: '#6366f1', // Indigo
           secondary: '#8b5cf6', // Violet
           accent: '#10b981', // Emerald / Trust

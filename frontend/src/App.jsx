@@ -80,7 +80,7 @@ export default function App() {
 
         {/* Global Footer (hidden on dedicated full-screen map view) */}
         {!isMapView && (
-          <footer className="relative z-10 border-t border-white/[0.08] py-7 text-xs text-slate-400 bg-[#060a14]/70 backdrop-blur-md mb-14 md:mb-0">
+          <footer className="relative z-10 border-t border-white/[0.08] py-7 text-xs text-zinc-400 bg-black/80 backdrop-blur-md mb-14 md:mb-0">
             <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center px-6 gap-3">
               <span>© 2026 LendTrust P2P Network · Built for secure hyperlocal sharing.</span>
               <span className="flex items-center gap-2 text-slate-300">

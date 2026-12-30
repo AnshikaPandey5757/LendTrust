@@ -86,7 +86,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
           </button>
 
           {/* Desktop Navigation Tabs with Sliding Active Indicator */}
-          <nav className="hidden md:flex items-center gap-1 p-1 rounded-2xl bg-slate-900/55 border border-white/[0.06]">
+          <nav className="hidden md:flex items-center gap-1 p-1 rounded-2xl bg-zinc-950/80 border border-white/[0.08]">
             {NAV_TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;

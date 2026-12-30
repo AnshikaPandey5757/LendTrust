@@ -143,15 +143,15 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
             onClick={() => onSelectItem?.(current.id)}
             className="absolute z-20 w-full max-w-[335px] rounded-3xl p-[1.5px] glow-border-animated shadow-[0_28px_70px_-15px_rgba(0,0,0,0.9)] cursor-pointer group"
           >
-            <div className="rounded-[22.5px] overflow-hidden bg-[#0c1324]">
+            <div className="rounded-[22.5px] overflow-hidden bg-[#09090d]">
               {/* Photo */}
-              <div className="relative h-[185px] w-full overflow-hidden bg-slate-900">
+              <div className="relative h-[185px] w-full overflow-hidden bg-zinc-950">
                 <img
                   src={current.image}
                   alt={current.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0c1324] via-transparent to-black/25" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#09090d] via-transparent to-black/30" />
 
                 {/* Category & Availability */}
                 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/15 text-[11px] font-semibold text-white">

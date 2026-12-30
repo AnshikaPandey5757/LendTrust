@@ -339,7 +339,7 @@ export default function Discovery({ onSelectItem, onOpenMap, onGoToTab }) {
       </section>
 
       {/* ==================== 3. LIVE REAL-GEAR PHOTO REEL MARQUEE ==================== */}
-      <section className="relative z-10 border-y border-white/[0.08] bg-[#0a1020]/55 backdrop-blur-md py-5 overflow-hidden">
+      <section className="relative z-10 border-y border-white/[0.08] bg-zinc-950/70 backdrop-blur-md py-5 overflow-hidden">
         <div className="animate-marquee flex items-center gap-4 px-2">
           {[...items, ...items].map((item, idx) => (
             <button
