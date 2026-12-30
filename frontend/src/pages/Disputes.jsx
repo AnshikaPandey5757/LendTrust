@@ -27,7 +27,6 @@ export default function Disputes() {
       if (res.ok) {
         const data = await res.json();
         setAiVerdict(data);
-        // Auto-fill slider and reason fields with AI suggestion
         setPayoutAmount(data.payoutAmountToLender);
         setRefundAmount(data.refundAmountToBorrower);
         setReason(data.verdictRationale);
