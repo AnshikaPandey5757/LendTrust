@@ -5,8 +5,8 @@
       "name": "Anshika Pandey",
       "email": "anshika@cuchd.in",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anshika",
-      "trustScore": 95,
-      "points": 410,
+      "trustScore": 100,
+      "points": 540,
       "role": "user",
       "location": "Chandigarh University Staff Quarters, Campus",
       "coordinates": {
@@ -83,6 +83,46 @@
           "action": "Listed \"dslr camera\" for lending",
           "points": 15,
           "date": "2026-06-05"
+        },
+        {
+          "action": "Listed \"camera\" for lending",
+          "points": 15,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Listed \"camera\" for lending",
+          "points": 15,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Listed \"camera\" for lending",
+          "points": 15,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Listed \"camera\" for lending",
+          "points": 15,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Listed \"camera\" for lending",
+          "points": 15,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Returned \"Epson Home Cinema 1080p Projector\" in perfect condition",
+          "points": 20,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Listed \"television\" for lending",
+          "points": 15,
+          "date": "2026-07-21"
+        },
+        {
+          "action": "Returned \"Decathlon 3-Person Camping Tent\" in perfect condition",
+          "points": 20,
+          "date": "2026-07-21"
         }
       ]
     },
@@ -91,8 +131,8 @@
       "name": "Karan Malhotra",
       "email": "karan.malhotra@cuchd.in",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Karan",
-      "trustScore": 88,
-      "points": 120,
+      "trustScore": 100,
+      "points": 160,
       "role": "user",
       "location": "Chandigarh University Hostel Block C, Powai",
       "coordinates": {
@@ -114,8 +154,8 @@
           "date": "2026-05-12"
         },
         "selfie": {
-          "verified": false,
-          "date": null
+          "verified": true,
+          "date": "2026-07-24"
         },
         "college": {
           "verified": true,
@@ -144,6 +184,21 @@
           "action": "Chandigarh University Roll verification",
           "points": 30,
           "date": "2026-05-11"
+        },
+        {
+          "action": "Lent \"Epson Home Cinema 1080p Projector\" successfully",
+          "points": 10,
+          "date": "2026-06-22"
+        },
+        {
+          "action": "Lent \"Decathlon 3-Person Camping Tent\" successfully",
+          "points": 10,
+          "date": "2026-07-21"
+        },
+        {
+          "action": "Webcam Selfie Matching Completed",
+          "points": 20,
+          "date": "2026-07-24"
         }
       ]
     },
@@ -290,7 +345,7 @@
       "deposit": 120,
       "replacementValue": 350,
       "radius": 4,
-      "availability": "Available",
+      "availability": "Rented",
       "location": "Hiranandani Gardens, Powai",
       "coordinates": {
         "lat": 19.119,
@@ -546,6 +601,186 @@
         "serialNumber": "SN-264269",
         "createdAt": "2026-06-05"
       }
+    },
+    {
+      "id": "item_1782122392500",
+      "title": "camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 4,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-713679",
+        "createdAt": "2026-06-22"
+      }
+    },
+    {
+      "id": "item_1782122540739",
+      "title": "camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 2,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-891570",
+        "createdAt": "2026-06-22"
+      }
+    },
+    {
+      "id": "item_1782122690821",
+      "title": "camera",
+      "description": "good quality",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 2,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-281462",
+        "createdAt": "2026-06-22"
+      }
+    },
+    {
+      "id": "item_1782123025213",
+      "title": "camera",
+      "description": "good",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-412260",
+        "createdAt": "2026-06-22"
+      }
+    },
+    {
+      "id": "item_1782123534565",
+      "title": "camera",
+      "description": "good",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 95,
+      "rentalFee": 20,
+      "deposit": 150,
+      "replacementValue": 1000,
+      "radius": 3,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-371239",
+        "createdAt": "2026-06-22"
+      }
+    },
+    {
+      "id": "item_1784656780186",
+      "title": "television",
+      "description": "colour tv\n",
+      "category": "Electronics",
+      "ownerId": "user_anshika",
+      "ownerName": "Anshika Pandey",
+      "ownerTrust": 100,
+      "rentalFee": 4,
+      "deposit": 30,
+      "replacementValue": 200,
+      "radius": 4,
+      "availability": "Available",
+      "location": "Chandigarh University Staff Quarters, Campus",
+      "coordinates": {
+        "lat": 19.135,
+        "lng": 72.915
+      },
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "electronics",
+        "camera"
+      ],
+      "conditionReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-467803",
+        "createdAt": "2026-07-21"
+      }
     }
   ],
   "transactions": [
@@ -576,6 +811,118 @@
         "overallScore": 10,
         "defects": [],
         "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=800&q=80"
+      },
+      "disputed": false
+    },
+    {
+      "id": "tx_1782123067489",
+      "itemId": "item_projector",
+      "itemTitle": "Epson Home Cinema 1080p Projector",
+      "lenderId": "user_karan",
+      "lenderName": "Karan Malhotra",
+      "borrowerId": "user_anshika",
+      "borrowerName": "Anshika Pandey",
+      "rentalFee": 18,
+      "deposit": 100,
+      "days": 3,
+      "totalPrice": 154,
+      "status": "Completed",
+      "rentalStartDate": "2026-06-22",
+      "rentalEndDate": "2026-06-25",
+      "escrowStatus": "Refunded",
+      "lendingAgreementHash": "0x0056e0dd85378d3e",
+      "signatureUrl": "data:image/png;base64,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",
+      "preReport": {
+        "overallScore": 9,
+        "defects": [
+          {
+            "type": "scratch",
+            "location": "top white casing plastic",
+            "severity": "low",
+            "description": "Light 2-inch hairline smudge. Purely cosmetic."
+          }
+        ],
+        "serialNumber": "EPSON-HC-302914",
+        "summary": "Inspection complete: Item matches listing specs perfectly with negligible wear."
+      },
+      "postReport": {
+        "overallScore": 10,
+        "defects": [
+          {
+            "type": "scratch",
+            "location": "top white casing plastic",
+            "severity": "low",
+            "description": "Light 2-inch hairline smudge. Purely cosmetic."
+          }
+        ],
+        "serialNumber": "EPSON-HC-302914",
+        "summary": "Inspection complete: Item matches listing specs perfectly with negligible wear."
+      },
+      "disputed": false
+    },
+    {
+      "id": "tx_1782123574437",
+      "itemId": "item_vr",
+      "itemTitle": "Oculus Quest 2 VR Headset (128GB)",
+      "lenderId": "user_rohan",
+      "lenderName": "Rohan Sharma",
+      "borrowerId": "user_anshika",
+      "borrowerName": "Anshika Pandey",
+      "rentalFee": 20,
+      "deposit": 120,
+      "days": 3,
+      "totalPrice": 180,
+      "status": "Active",
+      "rentalStartDate": "2026-06-22",
+      "rentalEndDate": "2026-06-25",
+      "escrowStatus": "Held",
+      "lendingAgreementHash": "0xe7e7035a5636c6fa",
+      "signatureUrl": "data:image/png;base64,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",
+      "preReport": {
+        "overallScore": 10,
+        "defects": [
+          {
+            "type": "dent",
+            "location": "left controller tracking ring",
+            "severity": "low",
+            "description": "Tiny micro-dent on outer ring border."
+          }
+        ],
+        "serialNumber": "OCULUS-Q2-881204",
+        "summary": "Inspection complete: Item matches listing specs perfectly with negligible wear."
+      },
+      "postReport": null,
+      "disputed": false
+    },
+    {
+      "id": "tx_1784656712540",
+      "itemId": "item_tent",
+      "itemTitle": "Decathlon 3-Person Camping Tent",
+      "lenderId": "user_karan",
+      "lenderName": "Karan Malhotra",
+      "borrowerId": "user_anshika",
+      "borrowerName": "Anshika Pandey",
+      "rentalFee": 8,
+      "deposit": 40,
+      "days": 3,
+      "totalPrice": 64,
+      "status": "Completed",
+      "rentalStartDate": "2026-07-21",
+      "rentalEndDate": "2026-07-24",
+      "escrowStatus": "Refunded",
+      "lendingAgreementHash": "0x3f7a453427e5beee",
+      "signatureUrl": "data:image/png;base64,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",
+      "preReport": {
+        "overallScore": 10,
+        "defects": [],
+        "serialNumber": "SN-493302",
+        "summary": "Inspection complete: Item matches listing specs perfectly with negligible wear."
+      },
+      "postReport": {
+        "overallScore": 9,
+        "defects": [],
+        "serialNumber": "SN-776270",
+        "summary": "Inspection complete: Item matches listing specs perfectly with negligible wear."
       },
       "disputed": false
     }
@@ -624,6 +971,114 @@
       "type": "info",
       "read": true,
       "timestamp": "2026-05-24T17:15:00Z"
+    },
+    {
+      "id": "notif_1782123067492_lender",
+      "userId": "user_karan",
+      "title": "Item Borrowed!",
+      "description": "Anshika Pandey has signed the agreement and locked $100 deposit in Escrow for your \"Epson Home Cinema 1080p Projector\".",
+      "type": "info",
+      "read": false,
+      "timestamp": "2026-06-22T10:11:07.492Z"
+    },
+    {
+      "id": "notif_1782123067494_borrower",
+      "userId": "user_anshika",
+      "title": "Escrow Locked",
+      "description": "Rent payment processed. $100 deposit held securely in Escrow for \"Epson Home Cinema 1080p Projector\".",
+      "type": "success",
+      "read": true,
+      "timestamp": "2026-06-22T10:11:07.494Z"
+    },
+    {
+      "id": "notif_1782123574443_lender",
+      "userId": "user_rohan",
+      "title": "Item Borrowed!",
+      "description": "Anshika Pandey has signed the agreement and locked $120 deposit in Escrow for your \"Oculus Quest 2 VR Headset (128GB)\".",
+      "type": "info",
+      "read": false,
+      "timestamp": "2026-06-22T10:19:34.443Z"
+    },
+    {
+      "id": "notif_1782123574445_borrower",
+      "userId": "user_anshika",
+      "title": "Escrow Locked",
+      "description": "Rent payment processed. $120 deposit held securely in Escrow for \"Oculus Quest 2 VR Headset (128GB)\".",
+      "type": "success",
+      "read": true,
+      "timestamp": "2026-06-22T10:19:34.445Z"
+    },
+    {
+      "id": "notif_1782123604171_ret_lender",
+      "userId": "user_karan",
+      "title": "Rental Completed",
+      "description": "\"Epson Home Cinema 1080p Projector\" has been returned in excellent condition. Fee payout transferred to your account.",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-06-22T10:20:04.171Z"
+    },
+    {
+      "id": "notif_1782123604178_ret_borrower",
+      "userId": "user_anshika",
+      "title": "Deposit Refunded",
+      "description": "Thank you for taking care of the item! Your security deposit of $100 is fully refunded.",
+      "type": "success",
+      "read": true,
+      "timestamp": "2026-06-22T10:20:04.178Z"
+    },
+    {
+      "id": "notif_1784656712556_lender",
+      "userId": "user_karan",
+      "title": "Item Borrowed!",
+      "description": "Anshika Pandey has signed the agreement and locked $40 deposit in Escrow for your \"Decathlon 3-Person Camping Tent\".",
+      "type": "info",
+      "read": false,
+      "timestamp": "2026-07-21T17:58:32.556Z"
+    },
+    {
+      "id": "notif_1784656712561_borrower",
+      "userId": "user_anshika",
+      "title": "Escrow Locked",
+      "description": "Rent payment processed. $40 deposit held securely in Escrow for \"Decathlon 3-Person Camping Tent\".",
+      "type": "success",
+      "read": true,
+      "timestamp": "2026-07-21T17:58:32.561Z"
+    },
+    {
+      "id": "notif_1784656858827_ret_lender",
+      "userId": "user_karan",
+      "title": "Rental Completed",
+      "description": "\"Decathlon 3-Person Camping Tent\" has been returned in excellent condition. Fee payout transferred to your account.",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-07-21T18:00:58.827Z"
+    },
+    {
+      "id": "notif_1784656858841_ret_borrower",
+      "userId": "user_anshika",
+      "title": "Deposit Refunded",
+      "description": "Thank you for taking care of the item! Your security deposit of $40 is fully refunded.",
+      "type": "success",
+      "read": true,
+      "timestamp": "2026-07-21T18:00:58.841Z"
+    },
+    {
+      "id": "notif_1784869734722",
+      "userId": "user_karan",
+      "title": "Verification Updated",
+      "description": "Successfully completed: Webcam Selfie Matching Completed. Your Trust Score is now 100/100.",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-07-24T05:08:54.722Z"
+    },
+    {
+      "id": "notif_1784869734744",
+      "userId": "user_karan",
+      "title": "Verification Updated",
+      "description": "Successfully completed: Webcam Selfie Matching Completed. Your Trust Score is now 100/100.",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-07-24T05:08:54.744Z"
     }
   ],
   "disputes": []
