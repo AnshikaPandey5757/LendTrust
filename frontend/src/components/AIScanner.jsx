@@ -118,7 +118,7 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
   };
 
   const getScoreBadge = (score) => {
-    if (score >= 9) return 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20';
+    if (score >= 9) return 'bg-mint-500/10 text-mint-400 border border-mint-500/20';
     if (score >= 7) return 'bg-amber-500/10 text-amber-400 border border-amber-500/20';
     return 'bg-rose-500/10 text-rose-400 border border-rose-500/20';
   };
@@ -130,11 +130,11 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
       <div className="flex items-center justify-between border-b border-brand-border/40 pb-3">
         <div className="flex items-center gap-2">
           <Sparkles className="w-4.5 h-4.5 text-brand-accent animate-pulse" />
-          <span className="font-outfit font-bold text-sm tracking-wide text-slate-200">
+          <span className="font-display font-bold text-sm tracking-wide text-fog-200">
             AI CONDITION CHECK — <span className="uppercase text-brand-primary font-extrabold">{stage}</span>
           </span>
         </div>
-        <span className="text-[10px] text-slate-400 px-2 py-0.5 rounded-full border border-slate-700 bg-slate-800">
+        <span className="text-[10px] text-fog-400 px-2 py-0.5 rounded-full border border-fog-700 bg-fog-800">
           Target: {itemName.split(' ')[0]}
         </span>
       </div>
@@ -143,18 +143,18 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
       <div className="relative aspect-video rounded-lg overflow-hidden border border-brand-border bg-black/90 flex items-center justify-center">
         {scanState === 'idle' && (
           <div className="flex flex-col items-center gap-3 text-center px-4">
-            <div className="w-14 h-14 rounded-full bg-brand-primary/10 flex items-center justify-center border border-brand-primary/20 text-brand-primary shadow-[0_0_15px_rgba(99,102,241,0.15)]">
+            <div className="w-14 h-14 rounded-full bg-brand-primary/10 flex items-center justify-center border border-brand-primary/20 text-brand-primary shadow-[0_0_15px_rgba(240,180,80,0.15)]">
               <Camera className="w-6 h-6" />
             </div>
             <div>
-              <p className="text-xs font-bold text-slate-300">Ready for visual analysis</p>
-              <p className="text-[10px] text-slate-500 mt-1 max-w-xs leading-relaxed">
+              <p className="text-xs font-bold text-fog-300">Ready for visual analysis</p>
+              <p className="text-[10px] text-fog-500 mt-1 max-w-xs leading-relaxed">
                 We will perform a condition check of cracks, dents, scratches, and verify the serial number.
               </p>
             </div>
             <button
               onClick={startCamera}
-              className="mt-2 px-4 py-2 rounded-lg bg-gradient-to-r from-brand-primary to-brand-secondary text-white text-xs font-bold hover:scale-[1.02] active:scale-[0.98] transition-all duration-300"
+              className="mt-2 px-4 py-2 rounded-lg btn-lantern text-xs font-bold hover:scale-[1.02] active:scale-[0.98] transition-all duration-300"
             >
               Start Diagnostic Camera
             </button>
@@ -164,10 +164,10 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
         {(scanState === 'streaming' || (scanState === 'idle' && streamActive)) && (
           <div className="w-full h-full relative">
             {cameraError ? (
-              <div className="absolute inset-0 flex flex-col items-center justify-center bg-slate-900/60 p-4">
+              <div className="absolute inset-0 flex flex-col items-center justify-center bg-fog-900/60 p-4">
                 <Disc className="w-10 h-10 text-brand-primary animate-spin mb-3" />
                 <p className="text-xs font-bold text-brand-primary">Simulated Visual Viewfinder Active</p>
-                <p className="text-[10px] text-slate-400 text-center mt-1 max-w-xs leading-relaxed">
+                <p className="text-[10px] text-fog-400 text-center mt-1 max-w-xs leading-relaxed">
                   (Physical camera not detected in sandbox. Clicking capture will load baseline item images for scanning).
                 </p>
               </div>
@@ -192,7 +192,7 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
 
             <button
               onClick={captureFrame}
-              className="absolute bottom-4 left-1/2 transform -translate-x-1/2 px-4 py-2 rounded-lg bg-brand-accent hover:bg-brand-accent/90 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-lg active:scale-95 transition-all"
+              className="absolute bottom-4 left-1/2 transform -translate-x-1/2 px-4 py-2 rounded-lg bg-brand-accent hover:bg-brand-accent/90 text-fog-950 font-bold text-xs flex items-center gap-1.5 shadow-lg active:scale-95 transition-all"
             >
               <Camera className="w-4 h-4" /> Capture Diagnostic Frame
             </button>
@@ -217,13 +217,13 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
 
             {/* Processing Logs Card overlay during scanning */}
             {scanState === 'scanning' && (
-              <div className="absolute inset-x-4 bottom-4 rounded-lg bg-black/85 border border-emerald-500/25 p-3 flex flex-col gap-1 z-10 max-h-24 overflow-y-auto">
+              <div className="absolute inset-x-4 bottom-4 rounded-lg bg-black/85 border border-mint-500/25 p-3 flex flex-col gap-1 z-10 max-h-24 overflow-y-auto">
                 <p className="text-[10px] text-brand-accent font-bold animate-pulse flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-accent animate-ping" />
                   ANALYZING SURFACE INTEGRITY
                 </p>
                 {scanLogs.map((log, index) => (
-                  <p key={index} className="text-[9px] text-slate-300 font-mono tracking-tight">{`> ${log}`}</p>
+                  <p key={index} className="text-[9px] text-fog-300 font-mono tracking-tight">{`> ${log}`}</p>
                 ))}
               </div>
             )}
@@ -233,9 +233,9 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
 
       {/* Control Actions */}
       {capturedPhoto && scanState === 'completed' && (
-        <div className="rounded-lg border border-brand-border bg-slate-900/40 p-4 flex flex-col gap-3">
+        <div className="rounded-lg border border-brand-border bg-fog-900/40 p-4 flex flex-col gap-3">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
+            <span className="text-xs font-bold text-fog-300 flex items-center gap-1.5">
               <CheckCircle className="w-4 h-4 text-brand-accent" /> Scan Complete
             </span>
             <span className={`text-xs font-extrabold px-2 py-0.5 rounded-md ${getScoreBadge(scanResult.overallScore)}`}>
@@ -245,11 +245,11 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
 
           <div className="grid grid-cols-2 gap-4 text-xs font-medium border-t border-brand-border/40 pt-3">
             <div>
-              <p className="text-[10px] text-slate-500">SERIAL NUMBER</p>
-              <p className="text-slate-200 font-mono mt-0.5">{scanResult.serialNumber || 'N/A'}</p>
+              <p className="text-[10px] text-fog-500">SERIAL NUMBER</p>
+              <p className="text-fog-200 font-mono mt-0.5">{scanResult.serialNumber || 'N/A'}</p>
             </div>
             <div>
-              <p className="text-[10px] text-slate-500">INTEGRITY STATUS</p>
+              <p className="text-[10px] text-fog-500">INTEGRITY STATUS</p>
               <p className={`font-bold mt-0.5 ${scanResult.defects && scanResult.defects.length > 0 ? 'text-brand-danger' : 'text-brand-accent'}`}>
                 {scanResult.defects && scanResult.defects.length > 0 ? 'Flagged Defects' : 'Approved (Clean)'}
               </p>
@@ -261,7 +261,7 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
               <p className="text-[10px] text-brand-danger font-bold uppercase tracking-wider mb-1">Defects Logged</p>
               <div className="flex flex-col gap-1.5">
                 {scanResult.defects.map((def, idx) => (
-                  <div key={idx} className="bg-brand-danger/5 border border-brand-danger/25 rounded p-2 text-[11px] text-slate-300">
+                  <div key={idx} className="bg-brand-danger/5 border border-brand-danger/25 rounded p-2 text-[11px] text-fog-300">
                     <span className="font-bold text-brand-danger capitalize">[{def.type}]</span> {def.location} - {def.description}
                   </div>
                 ))}
@@ -276,7 +276,7 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
                 setScanResult(null);
                 startCamera();
               }}
-              className="px-3 py-1.5 rounded border border-slate-700 hover:bg-slate-800 text-slate-300 text-xs font-bold transition-all flex items-center gap-1"
+              className="px-3 py-1.5 rounded border border-fog-700 hover:bg-fog-800 text-fog-300 text-xs font-bold transition-all flex items-center gap-1"
             >
               <RefreshCw className="w-3.5 h-3.5" /> Scan Again
             </button>
@@ -291,15 +291,15 @@ export default function AIScanner({ itemName, stage, onScanComplete, simulateDam
       )}
 
       {capturedPhoto && (scanState === 'idle' || scanState === 'streaming') && (
-        <div className="flex justify-between items-center bg-slate-900/40 rounded-lg p-3 border border-brand-border">
-          <span className="text-[11px] text-slate-400">Diagnostic image captured successfully.</span>
+        <div className="flex justify-between items-center bg-fog-900/40 rounded-lg p-3 border border-brand-border">
+          <span className="text-[11px] text-fog-400">Diagnostic image captured successfully.</span>
           <div className="flex gap-2">
             <button
               onClick={() => {
                 setCapturedPhoto(null);
                 startCamera();
               }}
-              className="px-2.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition-all"
+              className="px-2.5 py-1.5 rounded bg-fog-800 hover:bg-fog-700 text-fog-300 text-xs font-semibold transition-all"
             >
               Retake
             </button>

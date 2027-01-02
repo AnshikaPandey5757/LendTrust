@@ -5,6 +5,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
+    allowedHosts: [
+      'sb-3x7mxwtz1ocr.vercel.run',
+      'premium-ui-redesign-lendtrust-cf83899befbda61b.v0.build',
+    ],
     proxy: {
       '/api': {
         target: 'http://localhost:5000',

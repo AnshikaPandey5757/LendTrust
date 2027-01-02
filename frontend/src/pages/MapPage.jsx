@@ -73,20 +73,20 @@ export default function MapPage({ onSelectItem }) {
       <aside
         className={`${
           mobileView === 'list' ? 'flex' : 'hidden'
-        } lg:flex flex-col w-full lg:w-[380px] xl:w-[410px] h-full shrink-0 border-r border-brand-border/60 bg-[#050508] z-20`}
+        } lg:flex flex-col w-full lg:w-[380px] xl:w-[410px] h-full shrink-0 border-r border-brand-border/60 bg-[#081014] z-20`}
       >
         {/* Sidebar Header */}
         <div className="p-4 border-b border-brand-border/40 flex flex-col gap-3">
           <div className="flex items-center justify-between">
             <div>
-              <h1 className="font-outfit text-lg font-bold text-white flex items-center gap-2">
+              <h1 className="font-display text-lg font-bold text-white flex items-center gap-2">
                 Explore Map
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-brand-accent/10 border border-brand-accent/25 text-[10px] font-semibold text-brand-accent">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-accent animate-pulse" />
                   Live
                 </span>
               </h1>
-              <p className="text-xs text-slate-400 mt-0.5">
+              <p className="text-xs text-fog-400 mt-0.5">
                 {filteredItems.length} listings · {SAFE_MEETUP_ZONES.length} verified safe zones
               </p>
             </div>
@@ -95,7 +95,7 @@ export default function MapPage({ onSelectItem }) {
               className={`px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border transition-all flex items-center gap-1.5 ${
                 showSafeZones
                   ? 'bg-brand-accent/15 border-brand-accent/40 text-brand-accent'
-                  : 'bg-slate-800/50 border-slate-700/60 text-slate-400 hover:text-slate-200'
+                  : 'bg-fog-800/50 border-fog-700/60 text-fog-400 hover:text-fog-200'
               }`}
               title="Toggle Safe Meetup Zones"
             >
@@ -106,18 +106,18 @@ export default function MapPage({ onSelectItem }) {
 
           {/* Search Bar */}
           <div className="relative">
-            <Search className="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-fog-500 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search items, campus blocks, societies..."
-              className="w-full bg-slate-900/90 border border-brand-border/70 rounded-xl pl-9 pr-8 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-primary transition-colors"
+              className="w-full bg-fog-900/90 border border-brand-border/70 rounded-xl pl-9 pr-8 py-2.5 text-xs text-fog-100 placeholder-fog-500 focus:outline-none focus:border-brand-primary transition-colors"
             />
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-200"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-fog-500 hover:text-fog-200"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -125,7 +125,7 @@ export default function MapPage({ onSelectItem }) {
           </div>
 
           {/* Segmented Switch: Items vs Safe Zones */}
-          <div className="relative grid grid-cols-2 p-1 rounded-xl bg-slate-900/80 border border-brand-border/50">
+          <div className="relative grid grid-cols-2 p-1 rounded-xl bg-fog-900/80 border border-brand-border/50">
             {[
               { id: 'items', label: `Nearby Items (${filteredItems.length})`, icon: Package },
               { id: 'zones', label: `Safe Zones (${SAFE_MEETUP_ZONES.length})`, icon: Shield },
@@ -137,7 +137,7 @@ export default function MapPage({ onSelectItem }) {
                   key={tab.id}
                   onClick={() => setSidebarTab(tab.id)}
                   className={`relative z-10 flex items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-semibold transition-colors ${
-                    active ? 'text-white' : 'text-slate-400 hover:text-slate-200'
+                    active ? 'text-white' : 'text-fog-400 hover:text-fog-200'
                   }`}
                 >
                   {active && (
@@ -169,9 +169,9 @@ export default function MapPage({ onSelectItem }) {
               >
                 {filteredItems.length === 0 ? (
                   <div className="py-12 px-4 text-center rounded-xl border border-dashed border-brand-border/70 bg-brand-panel/30">
-                    <Sparkles className="w-6 h-6 text-slate-600 mx-auto mb-2" />
-                    <p className="text-sm font-semibold text-slate-300">No items match your filter</p>
-                    <p className="text-xs text-slate-500 mt-1">Try resetting your search or category.</p>
+                    <Sparkles className="w-6 h-6 text-fog-600 mx-auto mb-2" />
+                    <p className="text-sm font-semibold text-fog-300">No items match your filter</p>
+                    <p className="text-xs text-fog-500 mt-1">Try resetting your search or category.</p>
                   </div>
                 ) : (
                   filteredItems.map((item) => {
@@ -187,11 +187,11 @@ export default function MapPage({ onSelectItem }) {
                         whileHover={{ x: 2 }}
                         className={`w-full text-left flex gap-3 p-2.5 rounded-xl border transition-all ${
                           isSelected
-                            ? 'bg-brand-primary/15 border-brand-primary/60 shadow-[0_0_24px_-6px_rgba(99,102,241,0.5)]'
+                            ? 'bg-brand-primary/15 border-brand-primary/60 shadow-[0_0_24px_-6px_rgba(240,180,80,0.5)]'
                             : 'bg-brand-panel/70 border-brand-border/50 hover:border-brand-primary/35 hover:bg-brand-panelLight/50'
                         }`}
                       >
-                        <div className="relative w-24 h-20 rounded-lg overflow-hidden shrink-0 bg-slate-900">
+                        <div className="relative w-24 h-20 rounded-lg overflow-hidden shrink-0 bg-fog-900">
                           <img
                             src={item.image}
                             alt={item.title}
@@ -200,8 +200,8 @@ export default function MapPage({ onSelectItem }) {
                           <span
                             className={`absolute bottom-1 left-1 px-1.5 py-0.5 rounded text-[9px] font-bold ${
                               item.availability === 'Available'
-                                ? 'bg-emerald-500/90 text-slate-950'
-                                : 'bg-slate-800/90 text-slate-300'
+                                ? 'bg-mint-500/90 text-fog-950'
+                                : 'bg-fog-800/90 text-fog-300'
                             }`}
                           >
                             {item.availability}
@@ -209,16 +209,16 @@ export default function MapPage({ onSelectItem }) {
                         </div>
                         <div className="flex-1 min-w-0 flex flex-col justify-between py-0.5">
                           <div>
-                            <p className="text-xs font-bold text-slate-100 truncate">{item.title}</p>
-                            <p className="text-[11px] text-slate-400 flex items-center gap-1 mt-0.5 truncate">
-                              <MapPin className="w-3 h-3 text-slate-500 shrink-0" />
+                            <p className="text-xs font-bold text-fog-100 truncate">{item.title}</p>
+                            <p className="text-[11px] text-fog-400 flex items-center gap-1 mt-0.5 truncate">
+                              <MapPin className="w-3 h-3 text-fog-500 shrink-0" />
                               {item.location.split(',')[0]}
                             </p>
                           </div>
                           <div className="flex items-center justify-between">
-                            <span className="text-sm font-extrabold text-brand-primary font-outfit">
+                            <span className="text-sm font-extrabold text-brand-primary font-display">
                               ${item.rentalFee}
-                              <span className="text-[10px] font-medium text-slate-400">/day</span>
+                              <span className="text-[10px] font-medium text-fog-400">/day</span>
                             </span>
                             <span className="inline-flex items-center gap-1 text-[10px] font-bold text-brand-accent bg-brand-accent/10 border border-brand-accent/20 px-1.5 py-0.5 rounded-full">
                               <ShieldCheck className="w-3 h-3" />
@@ -253,7 +253,7 @@ export default function MapPage({ onSelectItem }) {
                       whileHover={{ x: 2 }}
                       className={`w-full text-left p-3.5 rounded-xl border transition-all ${
                         isSelected
-                          ? 'bg-brand-accent/15 border-brand-accent/55 shadow-[0_0_24px_-6px_rgba(16,185,129,0.45)]'
+                          ? 'bg-brand-accent/15 border-brand-accent/55 shadow-[0_0_24px_-6px_rgba(95,212,190,0.45)]'
                           : 'bg-brand-panel/70 border-brand-border/50 hover:border-brand-accent/35 hover:bg-brand-panelLight/50'
                       }`}
                     >
@@ -263,7 +263,7 @@ export default function MapPage({ onSelectItem }) {
                             <ShieldCheck className="w-4 h-4 text-brand-accent" />
                           </div>
                           <div>
-                            <p className="text-xs font-bold text-slate-100">{zone.name}</p>
+                            <p className="text-xs font-bold text-fog-100">{zone.name}</p>
                             <p className="text-[11px] text-brand-accent font-medium flex items-center gap-1 mt-0.5">
                               <Clock className="w-3 h-3" /> {zone.hours}
                             </p>
@@ -273,7 +273,7 @@ export default function MapPage({ onSelectItem }) {
                           {zone.tag}
                         </span>
                       </div>
-                      <p className="text-[11px] text-slate-400 mt-2 leading-relaxed">{zone.desc}</p>
+                      <p className="text-[11px] text-fog-400 mt-2 leading-relaxed">{zone.desc}</p>
                     </motion.button>
                   );
                 })}
@@ -309,7 +309,7 @@ export default function MapPage({ onSelectItem }) {
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
                   className={`relative px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap ${
-                    active ? 'text-white' : 'text-slate-300 hover:text-white'
+                    active ? 'text-white' : 'text-fog-300 hover:text-white'
                   }`}
                 >
                   {active && (
@@ -330,7 +330,7 @@ export default function MapPage({ onSelectItem }) {
             className={`pointer-events-auto flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold glass-heavy shadow-xl transition-all ${
               onlyAvailable
                 ? 'border-brand-accent/60 text-brand-accent'
-                : 'text-slate-300 hover:text-white'
+                : 'text-fog-300 hover:text-white'
             }`}
           >
             <SlidersHorizontal className="w-3.5 h-3.5" />
@@ -349,27 +349,27 @@ export default function MapPage({ onSelectItem }) {
               transition={{ duration: 0.28, ease: EASE_OUT }}
               className="absolute bottom-20 lg:bottom-6 left-4 right-4 sm:right-auto sm:w-[360px] z-[600] glass-heavy rounded-2xl border border-brand-primary/35 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.85)] overflow-hidden"
             >
-              <div className="relative h-36 w-full bg-slate-900">
+              <div className="relative h-36 w-full bg-fog-900">
                 <img
                   src={activePreviewItem.image}
                   alt={activePreviewItem.title}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c] via-transparent to-black/30" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0E1A1F] via-transparent to-black/30" />
                 <button
                   onClick={clearSelection}
-                  className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-black/60 backdrop-blur flex items-center justify-center text-slate-200 hover:bg-black/80 transition-colors"
+                  className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-black/60 backdrop-blur flex items-center justify-center text-fog-200 hover:bg-black/80 transition-colors"
                 >
                   <X className="w-4 h-4" />
                 </button>
-                <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-black/60 backdrop-blur border border-white/10 text-slate-200">
+                <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-black/60 backdrop-blur border border-white/10 text-fog-200">
                   {activePreviewItem.category}
                 </span>
                 <span
                   className={`absolute bottom-2.5 left-3 px-2 py-0.5 rounded-md text-[10px] font-bold ${
                     activePreviewItem.availability === 'Available'
-                      ? 'bg-emerald-500 text-slate-950'
-                      : 'bg-slate-700 text-slate-200'
+                      ? 'bg-mint-500 text-fog-950'
+                      : 'bg-fog-700 text-fog-200'
                   }`}
                 >
                   {activePreviewItem.availability}
@@ -379,10 +379,10 @@ export default function MapPage({ onSelectItem }) {
               <div className="p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <h3 className="font-outfit text-base font-bold text-white leading-snug">
+                    <h3 className="font-display text-base font-bold text-white leading-snug">
                       {activePreviewItem.title}
                     </h3>
-                    <p className="text-xs text-slate-400 flex items-center gap-1 mt-1">
+                    <p className="text-xs text-fog-400 flex items-center gap-1 mt-1">
                       <MapPin className="w-3.5 h-3.5 text-brand-primary shrink-0" />
                       {activePreviewItem.location}
                     </p>
@@ -391,10 +391,10 @@ export default function MapPage({ onSelectItem }) {
 
                 <div className="mt-3 pt-3 border-t border-brand-border/50 flex items-center justify-between text-xs">
                   <div className="flex items-baseline gap-1">
-                    <span className="font-outfit text-lg font-extrabold text-brand-primary">
+                    <span className="font-display text-lg font-extrabold text-brand-primary">
                       ${activePreviewItem.rentalFee}
                     </span>
-                    <span className="text-slate-400">/day · ${activePreviewItem.deposit} dep</span>
+                    <span className="text-fog-400">/day · ${activePreviewItem.deposit} dep</span>
                   </div>
                   <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-brand-accent/10 border border-brand-accent/25 text-brand-accent font-bold text-[11px]">
                     <ShieldCheck className="w-3.5 h-3.5" />
@@ -404,7 +404,7 @@ export default function MapPage({ onSelectItem }) {
 
                 <button
                   onClick={() => onSelectItem(activePreviewItem.id)}
-                  className="mt-3.5 w-full py-2.5 rounded-xl bg-gradient-to-r from-brand-primary to-brand-secondary text-white text-xs font-bold flex items-center justify-center gap-2 glow-primary btn-sheen transition-transform active:scale-[0.98]"
+                  className="mt-3.5 w-full py-2.5 rounded-xl btn-lantern text-xs font-bold flex items-center justify-center gap-2 glow-primary btn-sheen transition-transform active:scale-[0.98]"
                 >
                   View Full Details & Borrow
                   <ArrowRight className="w-4 h-4" />
@@ -431,21 +431,21 @@ export default function MapPage({ onSelectItem }) {
                     <span className="text-[10px] font-bold uppercase tracking-wider text-brand-accent">
                       Verified Safe Meetup Zone
                     </span>
-                    <h3 className="font-outfit text-sm font-bold text-white leading-tight">
+                    <h3 className="font-display text-sm font-bold text-white leading-tight">
                       {selectedZone.name}
                     </h3>
                   </div>
                 </div>
                 <button
                   onClick={clearSelection}
-                  className="text-slate-400 hover:text-white transition-colors"
+                  className="text-fog-400 hover:text-white transition-colors"
                 >
                   <X className="w-4 h-4" />
                 </button>
               </div>
-              <p className="text-xs text-slate-300 mt-3 leading-relaxed">{selectedZone.desc}</p>
+              <p className="text-xs text-fog-300 mt-3 leading-relaxed">{selectedZone.desc}</p>
               <div className="mt-3 pt-3 border-t border-brand-border/50 flex items-center justify-between text-[11px]">
-                <span className="text-slate-400 flex items-center gap-1">
+                <span className="text-fog-400 flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5 text-brand-accent" /> {selectedZone.hours}
                 </span>
                 <span className="px-2 py-0.5 rounded-full bg-brand-accent/10 border border-brand-accent/25 text-brand-accent font-semibold">
@@ -458,9 +458,9 @@ export default function MapPage({ onSelectItem }) {
 
         {/* Bottom Map Legend (when no card covers it on desktop) */}
         {!activePreviewItem && !selectedZone && (
-          <div className="hidden sm:flex items-center gap-4 absolute bottom-5 left-5 z-[500] glass-heavy rounded-xl px-3.5 py-2 text-[11px] text-slate-300 shadow-lg pointer-events-none">
+          <div className="hidden sm:flex items-center gap-4 absolute bottom-5 left-5 z-[500] glass-heavy rounded-xl px-3.5 py-2 text-[11px] text-fog-300 shadow-lg pointer-events-none">
             <span className="flex items-center gap-1.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-brand-primary border border-indigo-300" />
+              <span className="w-2.5 h-2.5 rounded-full bg-brand-primary border border-honey-300" />
               Available Gear
             </span>
             <span className="flex items-center gap-1.5">
@@ -474,7 +474,7 @@ export default function MapPage({ onSelectItem }) {
       {/* Mobile Floating Toggle (Map <-> List) */}
       <button
         onClick={() => setMobileView((v) => (v === 'map' ? 'list' : 'map'))}
-        className="lg:hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-[700] px-5 py-2.5 rounded-full bg-gradient-to-r from-brand-primary to-brand-secondary text-white text-xs font-bold shadow-2xl flex items-center gap-2 glow-primary"
+        className="lg:hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-[700] px-5 py-2.5 rounded-full btn-lantern text-xs font-bold shadow-2xl flex items-center gap-2 glow-primary"
       >
         {mobileView === 'map' ? (
           <>

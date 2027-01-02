@@ -157,8 +157,8 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
               onClick={() => setActiveSubTab(sub.id)}
               className={`px-4 py-1.5 rounded-lg text-xs font-bold transition-all ${
                 activeSubTab === sub.id
-                  ? 'bg-slate-800 text-slate-100 border border-slate-700/60'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-fog-800 text-fog-100 border border-fog-700/60'
+                  : 'text-fog-400 hover:text-fog-200'
               }`}
             >
               {sub.label}
@@ -166,7 +166,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
           ))}
         </div>
 
-        <div className="text-xs text-slate-400 flex items-center gap-2">
+        <div className="text-xs text-fog-400 flex items-center gap-2">
           <Award className="w-4.5 h-4.5 text-brand-secondary" />
           Available Trust Pool: <span className="font-extrabold text-white text-sm">{currentUser?.points || 0} pts</span>
         </div>
@@ -178,13 +178,13 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
           
           {/* Section 1: Items Borrowed (My Rentals) */}
           <div className="flex flex-col gap-4">
-            <h3 className="font-outfit font-extrabold text-sm text-slate-200 uppercase tracking-wider flex items-center gap-2">
+            <h3 className="font-display font-extrabold text-sm text-fog-200 uppercase tracking-wider flex items-center gap-2">
               <ArrowDownLeft className="w-4 h-4 text-brand-primary" /> Rented Items (As Borrower)
             </h3>
 
             <div className="flex flex-col gap-3">
               {myBorrowedTxs.length === 0 ? (
-                <div className="p-8 text-center bg-brand-panel/20 border border-brand-border/40 rounded-xl text-xs text-slate-500">
+                <div className="p-8 text-center bg-brand-panel/20 border border-brand-border/40 rounded-xl text-xs text-fog-500">
                   No active borrowed items. Find something on the Discover Map!
                 </div>
               ) : (
@@ -192,11 +192,11 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                   <div key={tx.id} className="bg-brand-panel border border-brand-border/60 rounded-xl p-4 flex flex-col gap-3 shadow-md relative">
                     <div className="flex justify-between items-start">
                       <div>
-                        <h4 className="text-xs font-bold text-slate-200">{tx.itemTitle}</h4>
-                        <p className="text-[10px] text-slate-400 mt-0.5">Lender: {tx.lenderName}</p>
+                        <h4 className="text-xs font-bold text-fog-200">{tx.itemTitle}</h4>
+                        <p className="text-[10px] text-fog-400 mt-0.5">Lender: {tx.lenderName}</p>
                       </div>
                       <span className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
-                        tx.status === 'Completed' ? 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20' :
+                        tx.status === 'Completed' ? 'text-mint-400 bg-mint-500/10 border-mint-500/20' :
                         tx.status === 'Disputed' ? 'text-brand-danger bg-brand-danger/10 border-brand-danger/20' :
                         'text-brand-escrow bg-brand-escrow/10 border-brand-escrow/20 animate-pulse'
                       }`}>
@@ -204,23 +204,23 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-3 gap-2 bg-slate-900/60 rounded-lg p-2.5 text-[10px] border border-slate-700/30">
+                    <div className="grid grid-cols-3 gap-2 bg-fog-900/60 rounded-lg p-2.5 text-[10px] border border-fog-700/30">
                       <div>
-                        <span className="text-slate-500 block text-[8px]">TOTAL PRICE</span>
-                        <span className="font-bold text-slate-200 mt-0.5">${tx.totalPrice}</span>
+                        <span className="text-fog-500 block text-[8px]">TOTAL PRICE</span>
+                        <span className="font-bold text-fog-200 mt-0.5">${tx.totalPrice}</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block text-[8px]">ESCROW POOL</span>
+                        <span className="text-fog-500 block text-[8px]">ESCROW POOL</span>
                         <span className="font-bold text-brand-escrow mt-0.5">${tx.deposit} Held</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block text-[8px]">RETURN DEADLINE</span>
-                        <span className="font-bold text-slate-200 mt-0.5 font-mono">{tx.rentalEndDate}</span>
+                        <span className="text-fog-500 block text-[8px]">RETURN DEADLINE</span>
+                        <span className="font-bold text-fog-200 mt-0.5 font-mono">{tx.rentalEndDate}</span>
                       </div>
                     </div>
 
                     <div className="flex items-center justify-between border-t border-brand-border/40 pt-2.5">
-                      <span className="text-[9px] text-slate-500 font-mono tracking-tight">Contract Hash: {tx.lendingAgreementHash.substring(0, 14)}...</span>
+                      <span className="text-[9px] text-fog-500 font-mono tracking-tight">Contract Hash: {tx.lendingAgreementHash.substring(0, 14)}...</span>
                       
                       {tx.status === 'Active' && (
                         <button
@@ -248,13 +248,13 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
 
           {/* Section 2: Items Lent (My Listings Out) */}
           <div className="flex flex-col gap-4">
-            <h3 className="font-outfit font-extrabold text-sm text-slate-200 uppercase tracking-wider flex items-center gap-2">
+            <h3 className="font-display font-extrabold text-sm text-fog-200 uppercase tracking-wider flex items-center gap-2">
               <ArrowUpRight className="w-4 h-4 text-brand-secondary" /> Lent Out Items (As Lender)
             </h3>
 
             <div className="flex flex-col gap-3">
               {myLentTxs.length === 0 ? (
-                <div className="p-8 text-center bg-brand-panel/20 border border-brand-border/40 rounded-xl text-xs text-slate-500">
+                <div className="p-8 text-center bg-brand-panel/20 border border-brand-border/40 rounded-xl text-xs text-fog-500">
                   You haven't lent out any items yet. Add a listing to earn trust points!
                 </div>
               ) : (
@@ -262,11 +262,11 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                   <div key={tx.id} className="bg-brand-panel border border-brand-border/60 rounded-xl p-4 flex flex-col gap-3 shadow-md relative">
                     <div className="flex justify-between items-start">
                       <div>
-                        <h4 className="text-xs font-bold text-slate-200">{tx.itemTitle}</h4>
-                        <p className="text-[10px] text-slate-400 mt-0.5">Borrower: {tx.borrowerName}</p>
+                        <h4 className="text-xs font-bold text-fog-200">{tx.itemTitle}</h4>
+                        <p className="text-[10px] text-fog-400 mt-0.5">Borrower: {tx.borrowerName}</p>
                       </div>
                       <span className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
-                        tx.status === 'Completed' ? 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20' :
+                        tx.status === 'Completed' ? 'text-mint-400 bg-mint-500/10 border-mint-500/20' :
                         tx.status === 'Disputed' ? 'text-brand-danger bg-brand-danger/10 border-brand-danger/20' :
                         'text-brand-escrow bg-brand-escrow/10 border-brand-escrow/20'
                       }`}>
@@ -274,23 +274,23 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-3 gap-2 bg-slate-900/60 rounded-lg p-2.5 text-[10px] border border-slate-700/30">
+                    <div className="grid grid-cols-3 gap-2 bg-fog-900/60 rounded-lg p-2.5 text-[10px] border border-fog-700/30">
                       <div>
-                        <span className="text-slate-500 block text-[8px]">PAYOUT (FEE)</span>
+                        <span className="text-fog-500 block text-[8px]">PAYOUT (FEE)</span>
                         <span className="font-bold text-brand-accent mt-0.5">+${tx.rentalFee * tx.days}</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block text-[8px]">SECURITY ESCROW</span>
+                        <span className="text-fog-500 block text-[8px]">SECURITY ESCROW</span>
                         <span className="font-bold text-brand-escrow mt-0.5">${tx.deposit} Held</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block text-[8px]">EXPECTED RETURN</span>
-                        <span className="font-bold text-slate-200 mt-0.5 font-mono">{tx.rentalEndDate}</span>
+                        <span className="text-fog-500 block text-[8px]">EXPECTED RETURN</span>
+                        <span className="font-bold text-fog-200 mt-0.5 font-mono">{tx.rentalEndDate}</span>
                       </div>
                     </div>
 
                     <div className="flex items-center justify-between border-t border-brand-border/40 pt-2.5">
-                      <span className="text-[9px] text-slate-500 font-mono">Contract Hash: {tx.lendingAgreementHash.substring(0, 14)}...</span>
+                      <span className="text-[9px] text-fog-500 font-mono">Contract Hash: {tx.lendingAgreementHash.substring(0, 14)}...</span>
                       {tx.status === 'Disputed' && (
                         <button
                           onClick={() => onGoToTab('disputes')}
@@ -313,29 +313,29 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
       {activeSubTab === 'list-item' && (
         <form onSubmit={handleListItem} className="max-w-xl mx-auto w-full bg-brand-panel border border-brand-border rounded-2xl p-6 shadow-xl flex flex-col gap-4">
           <div className="border-b border-brand-border pb-3">
-            <h3 className="font-outfit font-extrabold text-sm text-slate-200 uppercase tracking-wide">Register New Item Listing</h3>
-            <p className="text-[10px] text-slate-400">Share items securely. Safe escrow handles deposits; platform rewards you with trust points.</p>
+            <h3 className="font-display font-extrabold text-sm text-fog-200 uppercase tracking-wide">Register New Item Listing</h3>
+            <p className="text-[10px] text-fog-400">Share items securely. Safe escrow handles deposits; platform rewards you with trust points.</p>
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label className="text-[10px] text-slate-400 font-bold">ITEM NAME (TITLE) *</label>
+            <label className="text-[10px] text-fog-400 font-bold">ITEM NAME (TITLE) *</label>
             <input
               type="text"
               required
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder="e.g. Sony Alpha A7 III DSLR Camera"
-              className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-primary"
+              className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 placeholder-fog-500 focus:outline-none focus:border-brand-primary"
             />
           </div>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label className="text-[10px] text-slate-400 font-bold">CATEGORY *</label>
+              <label className="text-[10px] text-fog-400 font-bold">CATEGORY *</label>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+                className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
               >
                 <option>Electronics</option>
                 <option>Household</option>
@@ -345,26 +345,26 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label className="text-[10px] text-slate-400 font-bold">LEND RANGE (RADIUS IN KM)</label>
+              <label className="text-[10px] text-fog-400 font-bold">LEND RANGE (RADIUS IN KM)</label>
               <input
                 type="number"
                 value={radius}
                 onChange={(e) => setRadius(e.target.value)}
                 placeholder="3"
-                className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+                className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
               />
             </div>
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label className="text-[10px] text-slate-400 font-bold">DESCRIPTION & SPECS *</label>
+            <label className="text-[10px] text-fog-400 font-bold">DESCRIPTION & SPECS *</label>
             <textarea
               required
               rows={3}
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Mention accessories included, battery level, state, and specific rules..."
-              className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-primary resize-none"
+              className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 placeholder-fog-500 focus:outline-none focus:border-brand-primary resize-none"
             />
           </div>
 
@@ -376,8 +376,8 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
               onClick={handleSuggestPricing}
               className={`w-full py-2.5 rounded-lg border text-xs font-bold flex items-center justify-center gap-2 transition-all ${
                 title && !isValuing
-                  ? 'bg-gradient-to-r from-violet-600/20 to-brand-primary/20 border-brand-primary/40 text-brand-primary hover:border-brand-primary/80 hover:scale-[1.01]'
-                  : 'bg-slate-800/40 border-slate-700/40 text-slate-500 cursor-not-allowed'
+                  ? 'bg-gradient-to-r from-copper-600/20 to-brand-primary/20 border-brand-primary/40 text-brand-primary hover:border-brand-primary/80 hover:scale-[1.01]'
+                  : 'bg-fog-800/40 border-fog-700/40 text-fog-500 cursor-not-allowed'
               }`}
             >
               {isValuing ? (
@@ -394,7 +394,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
             </button>
 
             {aiRationale && (
-              <div className="bg-brand-primary/5 border border-brand-primary/20 rounded-lg p-3 text-[10px] text-slate-300 leading-relaxed flex items-start gap-2 animate-fadeIn">
+              <div className="bg-brand-primary/5 border border-brand-primary/20 rounded-lg p-3 text-[10px] text-fog-300 leading-relaxed flex items-start gap-2 animate-fadeIn">
                 <Sparkles className="w-3.5 h-3.5 text-brand-primary shrink-0 mt-0.5" />
                 <span>{aiRationale}</span>
               </div>
@@ -403,44 +403,44 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
 
           <div className="grid grid-cols-3 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label className="text-[10px] text-slate-400 font-bold">RENTAL FEE / DAY ($) *</label>
+              <label className="text-[10px] text-fog-400 font-bold">RENTAL FEE / DAY ($) *</label>
               <input
                 type="number"
                 required
                 value={rentalFee}
                 onChange={(e) => setRentalFee(e.target.value)}
                 placeholder="15"
-                className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+                className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
               />
             </div>
             
             <div className="flex flex-col gap-1.5">
-              <label className="text-[10px] text-slate-400 font-bold">ESCROW DEPOSIT ($) *</label>
+              <label className="text-[10px] text-fog-400 font-bold">ESCROW DEPOSIT ($) *</label>
               <input
                 type="number"
                 required
                 value={deposit}
                 onChange={(e) => setDeposit(e.target.value)}
                 placeholder="100"
-                className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+                className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
               />
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label className="text-[10px] text-slate-400 font-bold">REPLACEMENT VALUE ($)</label>
+              <label className="text-[10px] text-fog-400 font-bold">REPLACEMENT VALUE ($)</label>
               <input
                 type="number"
                 value={replacementValue}
                 onChange={(e) => setReplacementValue(e.target.value)}
                 placeholder="500"
-                className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+                className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
               />
             </div>
           </div>
 
           {/* Preset Images */}
           <div className="flex flex-col gap-1.5">
-            <label className="text-[10px] text-slate-400 font-bold">SELECT DEMO PRESET IMAGE</label>
+            <label className="text-[10px] text-fog-400 font-bold">SELECT DEMO PRESET IMAGE</label>
             <div className="grid grid-cols-6 gap-2">
               {Object.keys(imagePresets).map(preset => (
                 <button
@@ -450,7 +450,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                   className={`relative aspect-square rounded-lg border overflow-hidden transition-all ${
                     selectedImagePreset === preset 
                       ? 'border-brand-primary scale-95 ring-2 ring-brand-primary/20' 
-                      : 'border-slate-700 grayscale hover:grayscale-0'
+                      : 'border-fog-700 grayscale hover:grayscale-0'
                   }`}
                 >
                   <img src={imagePresets[preset]} alt={preset} className="w-full h-full object-cover" />
@@ -460,19 +460,19 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label className="text-[10px] text-slate-400 font-bold">EXCHANGE MEETS CO-ORDINATES *</label>
+            <label className="text-[10px] text-fog-400 font-bold">EXCHANGE MEETS CO-ORDINATES *</label>
             <input
               type="text"
               required
               value={location}
               onChange={(e) => setLocation(e.target.value)}
-              className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-brand-primary"
+              className="bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 focus:outline-none focus:border-brand-primary"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full mt-2 py-3 bg-gradient-to-r from-brand-primary to-brand-secondary text-white font-bold text-xs rounded-lg hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex items-center justify-center gap-1 shadow-lg cursor-pointer"
+            className="w-full mt-2 py-3 btn-lantern font-bold text-xs rounded-lg hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex items-center justify-center gap-1 shadow-lg cursor-pointer"
           >
             <PlusCircle className="w-4 h-4" /> Create Listing (+15 pts reward)
           </button>
@@ -484,8 +484,8 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
         <div className="max-w-4xl mx-auto w-full flex flex-col gap-6">
           
           <div className="text-center max-w-md mx-auto flex flex-col gap-1">
-            <h3 className="font-outfit font-extrabold text-lg text-white">Trust Points Rewards Store</h3>
-            <p className="text-xs text-slate-400 leading-normal">
+            <h3 className="font-display font-extrabold text-lg text-white">Trust Points Rewards Store</h3>
+            <p className="text-xs text-fog-400 leading-normal">
               Accumulate points from successful lending and safe returns. Redeem them for perks, fee waivers, or cosmetic badges.
             </p>
           </div>
@@ -499,13 +499,13 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                     <div className="w-10 h-10 rounded-lg bg-brand-secondary/10 flex items-center justify-center border border-brand-secondary/20 text-brand-secondary">
                       <Sparkles className="w-5 h-5 animate-pulse" />
                     </div>
-                    <h4 className="text-xs font-bold text-slate-100">{reward.name}</h4>
-                    <p className="text-[10px] text-slate-400 leading-relaxed">{reward.desc}</p>
+                    <h4 className="text-xs font-bold text-fog-100">{reward.name}</h4>
+                    <p className="text-[10px] text-fog-400 leading-relaxed">{reward.desc}</p>
                   </div>
 
                   <div className="flex flex-col gap-2 border-t border-brand-border/40 pt-3 mt-1">
                     <div className="flex justify-between items-center text-xs font-bold">
-                      <span className="text-[9px] text-slate-500">COST:</span>
+                      <span className="text-[9px] text-fog-500">COST:</span>
                       <span className="text-brand-secondary flex items-center gap-0.5"><Award className="w-3.5 h-3.5" /> {reward.cost} pts</span>
                     </div>
 
@@ -515,7 +515,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                       className={`w-full py-2 rounded text-xs font-bold transition-all ${
                         canAfford
                           ? 'bg-brand-secondary hover:bg-brand-secondary/95 text-white shadow shadow-brand-secondary/20 cursor-pointer'
-                          : 'bg-slate-800 text-slate-500 cursor-not-allowed'
+                          : 'bg-fog-800 text-fog-500 cursor-not-allowed'
                       }`}
                     >
                       Redeem Reward
@@ -535,10 +535,10 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
             
             <div className="flex justify-between items-start border-b border-brand-border pb-3">
               <div>
-                <h3 className="text-xs font-bold text-slate-200">Return Diagnostic Verification</h3>
-                <p className="text-[10px] text-slate-400">Complete AI condition post-check for "{returnTx.itemTitle}"</p>
+                <h3 className="text-xs font-bold text-fog-200">Return Diagnostic Verification</h3>
+                <p className="text-[10px] text-fog-400">Complete AI condition post-check for "{returnTx.itemTitle}"</p>
               </div>
-              <button onClick={() => { setReturnTx(null); setReturnScanResult(null); }} className="text-xs text-slate-500 hover:text-slate-300">
+              <button onClick={() => { setReturnTx(null); setReturnScanResult(null); }} className="text-xs text-fog-500 hover:text-fog-300">
                 Cancel
               </button>
             </div>
@@ -556,7 +556,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                   className="w-4 h-4 cursor-pointer accent-brand-danger"
                 />
               </div>
-              <p className="text-[9px] text-slate-400 mt-1 leading-normal">
+              <p className="text-[9px] text-fog-400 mt-1 leading-normal">
                 Check this box to simulate returning a damaged item (e.g. cracked camera lens/scratched casing). This will flag defects, lock the deposit in escrow, and trigger a mock dispute in the Disputes Court!
               </p>
             </div>
@@ -571,7 +571,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
             <div className="flex justify-end gap-2 border-t border-brand-border/40 pt-3">
               <button
                 onClick={() => { setReturnTx(null); setReturnScanResult(null); }}
-                className="px-3.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition-all"
+                className="px-3.5 py-1.5 rounded bg-fog-800 hover:bg-fog-700 text-fog-300 text-xs font-bold transition-all"
               >
                 Back
               </button>
@@ -582,7 +582,7 @@ export default function Dashboard({ onSelectItem, onGoToTab }) {
                 className={`px-5 py-1.5 rounded text-xs font-bold flex items-center gap-1 transition-all ${
                   returnScanResult
                     ? 'bg-brand-primary hover:bg-brand-primary/95 text-white shadow shadow-brand-primary/20 cursor-pointer'
-                    : 'bg-slate-800 text-slate-500 cursor-not-allowed'
+                    : 'bg-fog-800 text-fog-500 cursor-not-allowed'
                 }`}
               >
                 <CheckCircle className="w-4 h-4" /> Submit Condition Check

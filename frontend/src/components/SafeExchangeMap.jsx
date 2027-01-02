@@ -45,7 +45,7 @@ export const SAFE_MEETUP_ZONES = [
 ];
 
 const SHIELD_SVG = `
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5FD4BE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
     <path d="m9 12 2 2 4-4"/>
   </svg>
@@ -119,8 +119,8 @@ export default function SafeExchangeMap({
       const isSelected = selectedZoneId === zone.id;
 
       L.circle([zone.lat, zone.lng], {
-        color: '#10b981',
-        fillColor: '#10b981',
+        color: '#5FD4BE',
+        fillColor: '#5FD4BE',
         fillOpacity: isSelected ? 0.18 : 0.08,
         radius: isSelected ? 170 : 130,
         weight: isSelected ? 2 : 1,
@@ -131,8 +131,8 @@ export default function SafeExchangeMap({
         className: 'custom-leaflet-icon',
         html: `
           <div style="position:relative;width:36px;height:36px;display:flex;align-items:center;justify-content:center;">
-            <span class="safe-pin-ring" style="position:absolute;inset:0;border-radius:9999px;border:1.5px solid #10b981;"></span>
-            <div style="width:34px;height:34px;border-radius:9999px;background:${isSelected ? 'rgba(16,185,129,0.28)' : 'rgba(10,18,32,0.92)'};border:2px solid #10b981;display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px rgba(16,185,129,0.45);transition:transform 0.2s ease;">
+            <span class="safe-pin-ring" style="position:absolute;inset:0;border-radius:9999px;border:1.5px solid #5FD4BE;"></span>
+            <div style="width:34px;height:34px;border-radius:9999px;background:${isSelected ? 'rgba(95,212,190,0.28)' : 'rgba(10,18,32,0.92)'};border:2px solid #5FD4BE;display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px rgba(95,212,190,0.45);transition:transform 0.2s ease;">
               ${SHIELD_SVG}
             </div>
           </div>
@@ -171,20 +171,20 @@ export default function SafeExchangeMap({
       const isAvailable = item.availability === 'Available';
 
       const bg = isSelected
-        ? '#6366f1'
+        ? '#F0B450'
         : isAvailable
-        ? 'rgba(16, 23, 38, 0.95)'
-        : 'rgba(30, 41, 59, 0.85)';
+        ? 'rgba(11, 23, 28, 0.95)'
+        : 'rgba(34, 48, 54, 0.85)';
       const border = isSelected
-        ? '#a5b4fc'
+        ? '#F9DDA3'
         : isAvailable
-        ? 'rgba(99, 102, 241, 0.85)'
-        : 'rgba(100, 116, 139, 0.6)';
-      const textColor = isSelected ? '#ffffff' : isAvailable ? '#f8fafc' : '#94a3b8';
-      const dotColor = isAvailable ? '#10b981' : '#64748b';
+        ? 'rgba(240, 180, 80, 0.85)'
+        : 'rgba(99, 116, 123, 0.6)';
+      const textColor = isSelected ? '#081014' : isAvailable ? '#F4F7F7' : '#A9B7BC';
+      const dotColor = isAvailable ? '#5FD4BE' : '#63747B';
       const scale = isSelected ? 'transform:scale(1.14);' : '';
       const shadow = isSelected
-        ? '0 0 24px rgba(99,102,241,0.7)'
+        ? '0 0 24px rgba(240,180,80,0.7)'
         : '0 6px 18px rgba(0,0,0,0.55)';
 
       const itemIcon = L.divIcon({

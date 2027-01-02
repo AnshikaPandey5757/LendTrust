@@ -10,7 +10,7 @@ export default function AgreementPad({ onSign }) {
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
-    ctx.strokeStyle = '#6366f1'; // Indigo stroke
+    ctx.strokeStyle = '#F0B450'; // Indigo stroke
     ctx.lineWidth = 3;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
@@ -79,16 +79,16 @@ export default function AgreementPad({ onSign }) {
 
   return (
     <div className="w-full flex flex-col gap-2">
-      <div className="flex items-center justify-between text-xs text-slate-400">
+      <div className="flex items-center justify-between text-xs text-fog-400">
         <span>DRAW YOUR DIGITAL SIGNATURE BELOW</span>
         {hasSigned && (
-          <span className="text-emerald-400 font-bold flex items-center gap-1">
+          <span className="text-mint-400 font-bold flex items-center gap-1">
             <Check className="w-3 h-3" /> Signed
           </span>
         )}
       </div>
 
-      <div className="relative border border-slate-700 bg-slate-900/60 rounded-lg overflow-hidden h-36">
+      <div className="relative border border-fog-700 bg-fog-900/60 rounded-lg overflow-hidden h-36">
         <canvas
           ref={canvasRef}
           width={400}
@@ -103,7 +103,7 @@ export default function AgreementPad({ onSign }) {
           className="absolute inset-0 w-full h-full cursor-crosshair touch-none"
         />
         {!hasSigned && (
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none text-xs text-slate-500 font-medium">
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none text-xs text-fog-500 font-medium">
             Sign here using your cursor or finger
           </div>
         )}
@@ -113,7 +113,7 @@ export default function AgreementPad({ onSign }) {
         <button
           type="button"
           onClick={clearCanvas}
-          className="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 font-medium transition-colors flex items-center gap-1"
+          className="px-3 py-1.5 rounded bg-fog-800 hover:bg-fog-700 text-fog-300 font-medium transition-colors flex items-center gap-1"
         >
           <X className="w-3.5 h-3.5" /> Clear
         </button>
@@ -124,7 +124,7 @@ export default function AgreementPad({ onSign }) {
           className={`px-3 py-1.5 rounded font-bold transition-colors flex items-center gap-1 ${
             hasSigned
               ? 'bg-brand-primary hover:bg-brand-primary/95 text-white'
-              : 'bg-slate-800 text-slate-500 cursor-not-allowed'
+              : 'bg-fog-800 text-fog-500 cursor-not-allowed'
           }`}
         >
           <Check className="w-3.5 h-3.5" /> Confirm Signature

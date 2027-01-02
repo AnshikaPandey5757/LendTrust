@@ -37,7 +37,7 @@ export default function App() {
 
   return (
     <AppProvider>
-      <div className="relative flex flex-col min-h-screen text-slate-100 font-sans antialiased overflow-x-hidden">
+      <div className="relative flex flex-col min-h-screen text-fog-100 font-sans antialiased overflow-x-hidden">
         {/* Full-page animated LendTrust background (visible behind every section & page) */}
         {!isMapView && <LendTrustBackground />}
 
@@ -80,10 +80,10 @@ export default function App() {
 
         {/* Global Footer (hidden on dedicated full-screen map view) */}
         {!isMapView && (
-          <footer className="relative z-10 border-t border-white/[0.08] py-7 text-xs text-zinc-400 bg-black/80 backdrop-blur-md mb-14 md:mb-0">
+          <footer className="relative z-10 border-t border-white/[0.08] py-7 text-xs text-fog-400 bg-black/80 backdrop-blur-md mb-14 md:mb-0">
             <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center px-6 gap-3">
               <span>© 2026 LendTrust P2P Network · Built for secure hyperlocal sharing.</span>
-              <span className="flex items-center gap-2 text-slate-300">
+              <span className="flex items-center gap-2 text-fog-300">
                 <span className="w-2 h-2 rounded-full bg-brand-accent animate-pulse" />
                 Escrow Ledger & AI Verification Active
               </span>

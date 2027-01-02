@@ -7,25 +7,98 @@ export default {
   theme: {
     extend: {
       colors: {
+        // LendTrust "Night Neighborhood" palette:
+        // deep ink streets, warm porch-light honey (handover / primary),
+        // sea-glass mint (verified trust), cool fog neutrals.
         brand: {
-          dark: '#000000',
-          panel: '#0a0a0f',
-          panelLight: '#13131c',
-          border: '#1f1f2e',
-          primary: '#6366f1', // Indigo
-          secondary: '#8b5cf6', // Violet
-          accent: '#10b981', // Emerald / Trust
-          escrow: '#f59e0b', // Amber / Warning
-          danger: '#f43f5e', // Rose / Dispute
-        }
+          ink: '#081014',
+          dark: '#081014',
+          panel: '#0E1A1F',
+          panelLight: '#142329',
+          border: '#22343B',
+          primary: '#F0B450',
+          secondary: '#DB7A3A',
+          accent: '#5FD4BE',
+          escrow: '#F2C766',
+          danger: '#F0707A',
+        },
+        honey: {
+          50: '#FEF8EC',
+          100: '#FCEFD2',
+          200: '#F9DDA3',
+          300: '#F5C978',
+          400: '#F0B450',
+          500: '#E29A2E',
+          600: '#C27B1E',
+          700: '#9A5E19',
+          800: '#754717',
+          900: '#4F3112',
+          950: '#2B1A08',
+        },
+        copper: {
+          50: '#FDF4EE',
+          100: '#FAE3D3',
+          200: '#F4C6A6',
+          300: '#EDA67A',
+          400: '#E68E57',
+          500: '#DB7A3A',
+          600: '#BD6129',
+          700: '#964B22',
+          800: '#703920',
+          900: '#4B2718',
+          950: '#2A150C',
+        },
+        mint: {
+          50: '#EFFCF9',
+          100: '#D3F6EE',
+          200: '#A8EDDE',
+          300: '#7FE2CD',
+          400: '#5FD4BE',
+          500: '#3DBAA3',
+          600: '#2A9684',
+          700: '#23776A',
+          800: '#1F5E55',
+          900: '#1B4B45',
+          950: '#0B2A27',
+        },
+        tide: {
+          50: '#EEF7FC',
+          100: '#D6ECF7',
+          200: '#ADD8EE',
+          300: '#86C3E4',
+          400: '#62ADD8',
+          500: '#4392C2',
+          600: '#34769F',
+          700: '#2C5E7F',
+          800: '#264B64',
+          900: '#1F3D51',
+          950: '#122534',
+        },
+        fog: {
+          50: '#F4F7F7',
+          100: '#E6ECED',
+          200: '#CBD5D8',
+          300: '#A9B7BC',
+          400: '#8597A0',
+          500: '#63747B',
+          600: '#4A5960',
+          700: '#35434A',
+          800: '#223036',
+          900: '#152126',
+          950: '#0B1519',
+        },
       },
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        outfit: ['Outfit', 'sans-serif'],
+        sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', 'Manrope', 'ui-sans-serif', 'sans-serif'],
+      },
+      boxShadow: {
+        lift: '0 1px 0 0 rgba(255,255,255,0.04) inset, 0 24px 48px -24px rgba(0,0,0,0.7)',
+        lantern: '0 0 0 1px rgba(240,180,80,0.35), 0 18px 40px -12px rgba(240,180,80,0.45)',
       },
       animation: {
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-      }
+      },
     },
   },
   plugins: [],

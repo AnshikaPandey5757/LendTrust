@@ -13,10 +13,10 @@ import {
 import { EASE_OUT } from './MotionPrimitives';
 
 const FLOW_STEPS = [
-  { id: 'id', label: 'ID Verified', icon: UserCheck, color: 'text-indigo-300', bg: 'bg-indigo-500/15 border-indigo-500/35' },
-  { id: 'ai', label: 'AI Scan', icon: ScanLine, color: 'text-emerald-300', bg: 'bg-emerald-500/15 border-emerald-500/35' },
+  { id: 'id', label: 'ID Verified', icon: UserCheck, color: 'text-honey-300', bg: 'bg-honey-500/15 border-honey-500/35' },
+  { id: 'ai', label: 'AI Scan', icon: ScanLine, color: 'text-mint-300', bg: 'bg-mint-500/15 border-mint-500/35' },
   { id: 'escrow', label: 'Escrow', icon: Lock, color: 'text-amber-300', bg: 'bg-amber-500/15 border-amber-500/35' },
-  { id: 'zone', label: 'Safe Zone', icon: MapPin, color: 'text-sky-300', bg: 'bg-sky-500/15 border-sky-500/35' },
+  { id: 'zone', label: 'Safe Zone', icon: MapPin, color: 'text-tide-300', bg: 'bg-tide-500/15 border-tide-500/35' },
 ];
 
 export default function HeroGearShowcase({ items = [], onSelectItem }) {
@@ -101,7 +101,7 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
               alt={prevItem.title}
               className="w-full h-full object-cover brightness-75 saturate-90"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#080d1a]/80 via-[#080d1a]/15 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B171C]/80 via-[#0B171C]/15 to-transparent" />
           </motion.div>
         )}
 
@@ -127,7 +127,7 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
               alt={nextItem.title}
               className="w-full h-full object-cover brightness-75 saturate-90"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#080d1a]/80 via-[#080d1a]/15 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B171C]/80 via-[#0B171C]/15 to-transparent" />
           </motion.div>
         )}
 
@@ -143,15 +143,15 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
             onClick={() => onSelectItem?.(current.id)}
             className="absolute z-20 w-full max-w-[335px] rounded-3xl p-[1.5px] glow-border-animated shadow-[0_28px_70px_-15px_rgba(0,0,0,0.9)] cursor-pointer group"
           >
-            <div className="rounded-[22.5px] overflow-hidden bg-[#09090d]">
+            <div className="rounded-[22.5px] overflow-hidden bg-[#0B1519]">
               {/* Photo */}
-              <div className="relative h-[185px] w-full overflow-hidden bg-zinc-950">
+              <div className="relative h-[185px] w-full overflow-hidden bg-fog-950">
                 <img
                   src={current.image}
                   alt={current.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#09090d] via-transparent to-black/30" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1519] via-transparent to-black/30" />
 
                 {/* Category & Availability */}
                 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/15 text-[11px] font-semibold text-white">
@@ -160,8 +160,8 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
                 <span
                   className={`absolute top-3 right-3 px-2.5 py-1 rounded-lg text-[11px] font-bold backdrop-blur-md ${
                     current.availability === 'Available'
-                      ? 'bg-emerald-500 text-slate-950'
-                      : 'bg-slate-800/90 text-slate-300'
+                      ? 'bg-mint-500 text-fog-950'
+                      : 'bg-fog-800/90 text-fog-300'
                   }`}
                 >
                   {current.availability}
@@ -177,27 +177,27 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
               <div className="p-4 flex flex-col gap-2.5">
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <h3 className="font-outfit text-[15px] font-bold text-white leading-snug line-clamp-1 group-hover:text-indigo-200 transition-colors">
+                    <h3 className="font-display text-[15px] font-bold text-white leading-snug line-clamp-1 group-hover:text-honey-200 transition-colors">
                       {current.title}
                     </h3>
-                    <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5 truncate">
+                    <p className="text-xs text-fog-400 flex items-center gap-1 mt-0.5 truncate">
                       <MapPin className="w-3.5 h-3.5 text-brand-primary shrink-0" />
                       {current.location.split(',')[0]}
                     </p>
                   </div>
-                  <div className="w-8 h-8 rounded-xl bg-brand-primary/15 border border-brand-primary/35 flex items-center justify-center shrink-0 group-hover:bg-brand-primary group-hover:text-white text-indigo-300 transition-colors">
+                  <div className="w-8 h-8 rounded-xl bg-brand-primary/15 border border-brand-primary/35 flex items-center justify-center shrink-0 group-hover:bg-brand-primary group-hover:text-white text-honey-300 transition-colors">
                     <ArrowUpRight className="w-4 h-4" />
                   </div>
                 </div>
 
                 <div className="pt-2 border-t border-white/[0.08] flex items-center justify-between">
                   <div>
-                    <span className="font-outfit text-lg font-extrabold text-white">
+                    <span className="font-display text-lg font-extrabold text-white">
                       ${current.rentalFee}
                     </span>
-                    <span className="text-xs text-slate-400"> / day</span>
+                    <span className="text-xs text-fog-400"> / day</span>
                   </div>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-brand-accent/15 border border-brand-accent/30 text-[11px] font-bold text-emerald-300">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-brand-accent/15 border border-brand-accent/30 text-[11px] font-bold text-mint-300">
                     <ShieldCheck className="w-3.5 h-3.5" />
                     {current.ownerTrust}% Trust
                   </span>
@@ -211,14 +211,14 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
         <button
           onClick={goPrev}
           aria-label="Previous featured item"
-          className="absolute left-1 sm:left-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full glass-heavy border border-white/15 flex items-center justify-center text-slate-200 hover:text-white hover:border-brand-primary/60 transition-all shadow-lg"
+          className="absolute left-1 sm:left-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full glass-heavy border border-white/15 flex items-center justify-center text-fog-200 hover:text-white hover:border-brand-primary/60 transition-all shadow-lg"
         >
           <ChevronLeft className="w-4 h-4" />
         </button>
         <button
           onClick={goNext}
           aria-label="Next featured item"
-          className="absolute right-1 sm:right-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full glass-heavy border border-white/15 flex items-center justify-center text-slate-200 hover:text-white hover:border-brand-primary/60 transition-all shadow-lg"
+          className="absolute right-1 sm:right-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full glass-heavy border border-white/15 flex items-center justify-center text-fog-200 hover:text-white hover:border-brand-primary/60 transition-all shadow-lg"
         >
           <ChevronRight className="w-4 h-4" />
         </button>
@@ -234,7 +234,7 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
             className={`h-1.5 rounded-full transition-all duration-300 ${
               idx === activeIndex
                 ? 'w-7 bg-gradient-to-r from-brand-primary to-brand-accent'
-                : 'w-1.5 bg-slate-600 hover:bg-slate-400'
+                : 'w-1.5 bg-fog-600 hover:bg-fog-400'
             }`}
           />
         ))}
@@ -258,17 +258,17 @@ export default function HeroGearShowcase({ items = [], onSelectItem }) {
                 className={`relative rounded-xl py-2 px-1 flex flex-col items-center gap-1 border transition-colors ${
                   active
                     ? `${step.bg} shadow-lg`
-                    : 'bg-slate-900/50 border-white/[0.04]'
+                    : 'bg-fog-900/50 border-white/[0.04]'
                 }`}
               >
-                <Icon className={`w-4 h-4 ${active || passed ? step.color : 'text-slate-500'}`} />
-                <span className="text-[10px] font-bold text-slate-100 whitespace-nowrap">
+                <Icon className={`w-4 h-4 ${active || passed ? step.color : 'text-fog-500'}`} />
+                <span className="text-[10px] font-bold text-fog-100 whitespace-nowrap">
                   {step.label}
                 </span>
                 {active && (
                   <motion.span
                     layoutId="activeFlowDot"
-                    className="w-1 h-1 rounded-full bg-emerald-400"
+                    className="w-1 h-1 rounded-full bg-mint-400"
                   />
                 )}
               </motion.div>

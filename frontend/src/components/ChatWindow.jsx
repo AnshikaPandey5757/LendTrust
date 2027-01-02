@@ -94,12 +94,12 @@ export default function ChatWindow({ chatId, onClose }) {
         <div className="flex items-center gap-2">
           <div className="w-2.5 h-2.5 rounded-full bg-brand-accent animate-pulse" />
           <div>
-            <h4 className="text-xs font-bold text-slate-100">{otherName}</h4>
-            <span className="text-[9px] text-slate-400">Hyperlocal encrypted connection</span>
+            <h4 className="text-xs font-bold text-fog-100">{otherName}</h4>
+            <span className="text-[9px] text-fog-400">Hyperlocal encrypted connection</span>
           </div>
         </div>
         {onClose && (
-          <button onClick={onClose} className="text-xs text-slate-400 hover:text-slate-200">
+          <button onClick={onClose} className="text-xs text-fog-400 hover:text-fog-200">
             Close
           </button>
         )}
@@ -113,12 +113,12 @@ export default function ChatWindow({ chatId, onClose }) {
             <div key={index} className={`flex flex-col max-w-[75%] ${isMe ? 'self-end items-end' : 'self-start items-start'}`}>
               <div className={`p-2.5 rounded-xl text-xs leading-relaxed ${
                 isMe 
-                  ? 'bg-brand-primary text-white rounded-br-none shadow-[0_4px_10px_rgba(99,102,241,0.2)]' 
-                  : 'bg-slate-800 text-slate-200 rounded-bl-none border border-slate-700'
+                  ? 'bg-brand-primary text-brand-ink rounded-br-none shadow-[0_4px_10px_rgba(240,180,80,0.2)]' 
+                  : 'bg-fog-800 text-fog-200 rounded-bl-none border border-fog-700'
               }`}>
                 {msg.text}
               </div>
-              <span className="text-[9px] text-slate-500 mt-1 font-mono">
+              <span className="text-[9px] text-fog-500 mt-1 font-mono">
                 {new Date(msg.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
               </span>
             </div>
@@ -128,12 +128,12 @@ export default function ChatWindow({ chatId, onClose }) {
       </div>
 
       {/* Suggestion Chips */}
-      <div className="px-3 py-2 border-t border-brand-border/40 bg-slate-900/40 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap scrollbar-none">
+      <div className="px-3 py-2 border-t border-brand-border/40 bg-fog-900/40 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap scrollbar-none">
         {quickReplies.map((reply, idx) => (
           <button
             key={idx}
             onClick={() => handleSend(reply)}
-            className="px-2.5 py-1 rounded-full border border-slate-700 hover:border-brand-primary/50 bg-slate-800/60 text-[10px] text-slate-300 font-medium transition-colors"
+            className="px-2.5 py-1 rounded-full border border-fog-700 hover:border-brand-primary/50 bg-fog-800/60 text-[10px] text-fog-300 font-medium transition-colors"
           >
             {reply}
           </button>
@@ -148,11 +148,11 @@ export default function ChatWindow({ chatId, onClose }) {
           onChange={(e) => setInputText(e.target.value)}
           onKeyDown={(e) => e.key === 'Enter' && handleSend()}
           placeholder={`Message ${otherName.split(' ')[0]}...`}
-          className="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-primary"
+          className="flex-1 bg-fog-900 border border-fog-700 rounded-lg px-3 py-2 text-xs text-fog-200 placeholder-fog-500 focus:outline-none focus:border-brand-primary"
         />
         <button
           onClick={() => handleSend()}
-          className="p-2 bg-brand-primary text-white rounded-lg hover:bg-brand-primary/95 transition-all flex items-center justify-center cursor-pointer"
+          className="p-2 bg-brand-primary text-brand-ink rounded-lg hover:bg-brand-primary/95 transition-all flex items-center justify-center cursor-pointer"
         >
           <Send className="w-4 h-4" />
         </button>

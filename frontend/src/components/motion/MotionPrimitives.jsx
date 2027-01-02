@@ -50,9 +50,9 @@ export function ParticleField({ className = '', density = 52 }) {
     const pointer = { x: -9999, y: -9999 };
 
     const palette = [
-      'rgba(99, 102, 241, ', // indigo
-      'rgba(139, 92, 246, ', // violet
-      'rgba(16, 185, 129, ', // emerald
+      'rgba(240, 180, 80, ', // indigo
+      'rgba(224, 138, 60, ', // violet
+      'rgba(95, 212, 190, ', // emerald
     ];
 
     let particles = [];
@@ -112,7 +112,7 @@ export function ParticleField({ className = '', density = 52 }) {
           p.x -= (dxm / distM) * 0.35;
           p.y -= (dym / distM) * 0.35;
           ctx.beginPath();
-          ctx.strokeStyle = `rgba(99, 102, 241, ${(1 - distM / 150) * 0.3})`;
+          ctx.strokeStyle = `rgba(240, 180, 80, ${(1 - distM / 150) * 0.3})`;
           ctx.lineWidth = 0.8;
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(pointer.x, pointer.y);
@@ -186,15 +186,15 @@ export function AuroraBackground({ className = '', withBeams = true }) {
       {withBeams && (
         <div className="absolute inset-0 overflow-hidden">
           <div
-            className="absolute left-[18%] top-0 w-[1.5px] h-72 bg-gradient-to-b from-transparent via-indigo-400/60 to-transparent animate-beam"
+            className="absolute left-[18%] top-0 w-[1.5px] h-72 bg-gradient-to-b from-transparent via-honey-400/60 to-transparent animate-beam"
             style={{ animationDelay: '0s', animationDuration: '6.5s' }}
           />
           <div
-            className="absolute left-[52%] top-0 w-[1.5px] h-80 bg-gradient-to-b from-transparent via-emerald-400/50 to-transparent animate-beam"
+            className="absolute left-[52%] top-0 w-[1.5px] h-80 bg-gradient-to-b from-transparent via-mint-400/50 to-transparent animate-beam"
             style={{ animationDelay: '2.2s', animationDuration: '8s' }}
           />
           <div
-            className="absolute left-[82%] top-0 w-[1.5px] h-64 bg-gradient-to-b from-transparent via-violet-400/55 to-transparent animate-beam"
+            className="absolute left-[82%] top-0 w-[1.5px] h-64 bg-gradient-to-b from-transparent via-copper-400/55 to-transparent animate-beam"
             style={{ animationDelay: '4.1s', animationDuration: '7.2s' }}
           />
         </div>
@@ -212,15 +212,15 @@ export function OrbitRings({ className = '' }) {
       className={`pointer-events-none flex items-center justify-center absolute inset-0 overflow-hidden -z-10 ${className}`}
     >
       {/* Inner dashed ring */}
-      <div className="w-[460px] h-[460px] sm:w-[560px] sm:h-[560px] rounded-full border border-indigo-400/20 border-dashed animate-spin-slow absolute">
-        <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-brand-primary shadow-[0_0_16px_4px_rgba(99,102,241,0.85)]" />
-        <span className="absolute bottom-6 right-12 w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_12px_3px_rgba(16,185,129,0.85)]" />
+      <div className="w-[460px] h-[460px] sm:w-[560px] sm:h-[560px] rounded-full border border-honey-400/20 border-dashed animate-spin-slow absolute">
+        <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-brand-primary shadow-[0_0_16px_4px_rgba(240,180,80,0.85)]" />
+        <span className="absolute bottom-6 right-12 w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_12px_3px_rgba(95,212,190,0.85)]" />
       </div>
 
       {/* Outer subtle ring */}
-      <div className="w-[700px] h-[700px] sm:w-[860px] sm:h-[860px] rounded-full border border-emerald-400/12 animate-spin-reverse-slow absolute">
-        <span className="absolute top-1/2 -right-1.5 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-brand-secondary shadow-[0_0_16px_4px_rgba(139,92,246,0.85)]" />
-        <span className="absolute top-14 left-24 w-2 h-2 rounded-full bg-sky-400 shadow-[0_0_12px_3px_rgba(56,189,248,0.8)]" />
+      <div className="w-[700px] h-[700px] sm:w-[860px] sm:h-[860px] rounded-full border border-mint-400/12 animate-spin-reverse-slow absolute">
+        <span className="absolute top-1/2 -right-1.5 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-brand-secondary shadow-[0_0_16px_4px_rgba(224,138,60,0.85)]" />
+        <span className="absolute top-14 left-24 w-2 h-2 rounded-full bg-tide-400 shadow-[0_0_12px_3px_rgba(120,190,230,0.8)]" />
       </div>
     </div>
   );
@@ -336,7 +336,7 @@ export function AnimatedCounter({ value, suffix = '', prefix = '', duration = 1.
 export function SpotlightCard({
   children,
   className = '',
-  spotlightColor = 'rgba(99, 102, 241, 0.16)',
+  spotlightColor = 'rgba(240, 180, 80, 0.16)',
   onClick,
 }) {
   const mouseX = useMotionValue(-300);

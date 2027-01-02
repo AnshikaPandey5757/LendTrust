@@ -51,7 +51,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
   };
 
   const getScoreColor = (score) => {
-    if (score >= 90) return 'text-emerald-400 bg-emerald-500/10 border-emerald-500/25';
+    if (score >= 90) return 'text-mint-400 bg-mint-500/10 border-mint-500/25';
     if (score >= 75) return 'text-amber-400 bg-amber-500/10 border-amber-500/25';
     return 'text-rose-400 bg-rose-500/10 border-rose-500/25';
   };
@@ -69,24 +69,24 @@ export default function Navbar({ activeTab, setActiveTab }) {
               whileHover={{ rotate: -6, scale: 1.06 }}
               whileTap={{ scale: 0.95 }}
               transition={{ type: 'spring', stiffness: 400, damping: 20 }}
-              className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-primary via-brand-secondary to-emerald-400 p-[1.5px] glow-primary"
+              className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-primary via-brand-secondary to-mint-400 p-[1.5px] glow-primary"
             >
-              <div className="w-full h-full rounded-[10px] bg-[#0d1426] flex items-center justify-center">
+              <div className="w-full h-full rounded-[10px] bg-[#0E1A1F] flex items-center justify-center">
                 <Shield className="w-5 h-5 text-white" />
               </div>
             </motion.div>
             <div className="leading-tight">
-              <span className="font-outfit text-xl font-extrabold tracking-tight bg-gradient-to-r from-white via-indigo-100 to-brand-primary bg-clip-text text-transparent">
+              <span className="font-display text-xl font-extrabold tracking-tight bg-gradient-to-r from-white via-honey-100 to-brand-primary bg-clip-text text-transparent">
                 LendTrust
               </span>
-              <span className="block text-[9px] text-slate-400 tracking-[0.2em] uppercase font-semibold">
+              <span className="block text-[9px] text-fog-400 tracking-[0.2em] uppercase font-semibold">
                 Hyperlocal P2P
               </span>
             </div>
           </button>
 
           {/* Desktop Navigation Tabs with Sliding Active Indicator */}
-          <nav className="hidden md:flex items-center gap-1 p-1 rounded-2xl bg-zinc-950/80 border border-white/[0.08]">
+          <nav className="hidden md:flex items-center gap-1 p-1 rounded-2xl bg-fog-950/80 border border-white/[0.08]">
             {NAV_TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -94,18 +94,18 @@ export default function Navbar({ activeTab, setActiveTab }) {
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`relative px-3.5 lg:px-4 py-2 rounded-xl font-outfit text-[13px] font-semibold transition-colors flex items-center gap-1.5 whitespace-nowrap ${
-                    isActive ? 'text-white' : 'text-slate-400 hover:text-slate-100'
+                  className={`relative px-3.5 lg:px-4 py-2 rounded-xl font-display text-[13px] font-semibold transition-colors flex items-center gap-1.5 whitespace-nowrap ${
+                    isActive ? 'text-white' : 'text-fog-400 hover:text-fog-100'
                   }`}
                 >
                   {isActive && (
                     <motion.div
                       layoutId="activeNavPill"
                       transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-brand-primary/25 to-brand-secondary/20 border border-brand-primary/40 shadow-[0_0_20px_-6px_rgba(99,102,241,0.55)] -z-10"
+                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-brand-primary/25 to-brand-secondary/20 border border-brand-primary/40 shadow-[0_0_20px_-6px_rgba(240,180,80,0.55)] -z-10"
                     />
                   )}
-                  <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-indigo-300' : 'text-slate-500'}`} />
+                  <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-honey-300' : 'text-fog-500'}`} />
                   {tab.label}
                 </button>
               );
@@ -120,7 +120,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
                 whileTap={{ scale: 0.92 }}
                 onClick={handleNotifClick}
                 aria-label="Notifications"
-                className="p-2.5 rounded-xl bg-slate-900/55 border border-white/[0.06] hover:border-brand-primary/40 text-slate-300 hover:text-white transition-colors relative"
+                className="p-2.5 rounded-xl bg-fog-900/55 border border-white/[0.06] hover:border-brand-primary/40 text-fog-300 hover:text-white transition-colors relative"
               >
                 <Bell className="w-4.5 h-4.5" />
                 {unreadCount > 0 && (
@@ -141,19 +141,19 @@ export default function Navbar({ activeTab, setActiveTab }) {
                     className="absolute right-0 mt-3 w-80 max-w-[90vw] rounded-2xl glass-heavy border border-brand-border/70 shadow-2xl z-50 overflow-hidden"
                   >
                     <div className="px-4 py-3 border-b border-brand-border/50 flex justify-between items-center">
-                      <span className="font-outfit font-bold text-sm text-white">Notifications</span>
+                      <span className="font-display font-bold text-sm text-white">Notifications</span>
                       <span className="text-[10px] font-medium text-brand-accent">All caught up</span>
                     </div>
                     <div className="max-h-72 overflow-y-auto divide-y divide-brand-border/30">
                       {notifications.length === 0 ? (
-                        <div className="px-4 py-8 text-center text-xs text-slate-500">
+                        <div className="px-4 py-8 text-center text-xs text-fog-500">
                           No notifications yet.
                         </div>
                       ) : (
                         notifications.map((notif) => (
                           <div
                             key={notif.id}
-                            className={`px-4 py-3 hover:bg-slate-800/40 transition-colors ${
+                            className={`px-4 py-3 hover:bg-fog-800/40 transition-colors ${
                               !notif.read ? 'bg-brand-primary/5' : ''
                             }`}
                           >
@@ -168,11 +168,11 @@ export default function Navbar({ activeTab, setActiveTab }) {
                                 }`}
                               />
                               <div>
-                                <p className="text-xs font-semibold text-slate-100">{notif.title}</p>
-                                <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
+                                <p className="text-xs font-semibold text-fog-100">{notif.title}</p>
+                                <p className="text-[11px] text-fog-400 mt-0.5 leading-relaxed">
                                   {notif.description}
                                 </p>
-                                <p className="text-[10px] text-slate-500 mt-1">
+                                <p className="text-[10px] text-fog-500 mt-1">
                                   {new Date(notif.timestamp).toLocaleTimeString([], {
                                     hour: '2-digit',
                                     minute: '2-digit',
@@ -197,23 +197,23 @@ export default function Navbar({ activeTab, setActiveTab }) {
                     setShowNotif(false);
                     setShowProfileMenu((prev) => !prev);
                   }}
-                  className="flex items-center gap-2.5 pl-1.5 pr-2.5 py-1.5 rounded-xl bg-slate-900/55 border border-white/[0.06] hover:border-brand-primary/40 transition-all"
+                  className="flex items-center gap-2.5 pl-1.5 pr-2.5 py-1.5 rounded-xl bg-fog-900/55 border border-white/[0.06] hover:border-brand-primary/40 transition-all"
                 >
                   <img
                     src={currentUser.avatar}
                     alt={currentUser.name}
-                    className="w-7 h-7 rounded-lg border border-slate-600/80 bg-slate-800 object-cover"
+                    className="w-7 h-7 rounded-lg border border-fog-600/80 bg-fog-800 object-cover"
                   />
                   <div className="hidden lg:block text-left leading-tight">
-                    <p className="text-xs font-bold text-slate-100 truncate max-w-[110px]">
+                    <p className="text-xs font-bold text-fog-100 truncate max-w-[110px]">
                       {currentUser.name.split(' ')[0]}
                     </p>
-                    <p className="text-[10px] text-emerald-400 font-semibold">
+                    <p className="text-[10px] text-mint-400 font-semibold">
                       {currentUser.trustScore}% Trust
                     </p>
                   </div>
                   <ChevronDown
-                    className={`w-3.5 h-3.5 text-slate-400 transition-transform duration-200 ${
+                    className={`w-3.5 h-3.5 text-fog-400 transition-transform duration-200 ${
                       showProfileMenu ? 'rotate-180' : ''
                     }`}
                   />
@@ -234,13 +234,13 @@ export default function Navbar({ activeTab, setActiveTab }) {
                           <img
                             src={currentUser.avatar}
                             alt={currentUser.name}
-                            className="w-11 h-11 rounded-xl border border-brand-primary/40 bg-slate-800"
+                            className="w-11 h-11 rounded-xl border border-brand-primary/40 bg-fog-800"
                           />
                           <div className="min-w-0">
-                            <p className="font-outfit font-bold text-sm text-white truncate">
+                            <p className="font-display font-bold text-sm text-white truncate">
                               {currentUser.name}
                             </p>
-                            <p className="text-[11px] text-slate-400 truncate">{currentUser.email}</p>
+                            <p className="text-[11px] text-fog-400 truncate">{currentUser.email}</p>
                           </div>
                         </div>
                         <div className="mt-3 flex items-center gap-2">
@@ -251,7 +251,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
                           >
                             Trust {currentUser.trustScore}/100
                           </span>
-                          <span className="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-brand-secondary/10 border border-brand-secondary/25 text-violet-300 flex items-center gap-1">
+                          <span className="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-brand-secondary/10 border border-brand-secondary/25 text-copper-300 flex items-center gap-1">
                             <Award className="w-3 h-3" /> {currentUser.points || 0} pts
                           </span>
                         </div>
@@ -275,18 +275,18 @@ export default function Navbar({ activeTab, setActiveTab }) {
                                 className={`w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-left transition-colors ${
                                   selected
                                     ? 'bg-brand-primary/15 border border-brand-primary/35 text-white'
-                                    : 'hover:bg-slate-800/60 border border-transparent text-slate-300'
+                                    : 'hover:bg-fog-800/60 border border-transparent text-fog-300'
                                 }`}
                               >
                                 <div className="flex items-center gap-2.5 min-w-0">
                                   <img
                                     src={u.avatar}
                                     alt={u.name}
-                                    className="w-7 h-7 rounded-lg bg-slate-800 shrink-0"
+                                    className="w-7 h-7 rounded-lg bg-fog-800 shrink-0"
                                   />
                                   <div className="min-w-0">
                                     <p className="text-xs font-semibold truncate">{u.name}</p>
-                                    <p className="text-[10px] text-slate-400">
+                                    <p className="text-[10px] text-fog-400">
                                       Trust {u.trustScore} · {u.points} pts
                                     </p>
                                   </div>
@@ -317,7 +317,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
                 className={`relative flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl transition-colors ${
-                  isActive ? 'text-white' : 'text-slate-400'
+                  isActive ? 'text-white' : 'text-fog-400'
                 }`}
               >
                 {isActive && (
@@ -327,7 +327,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
                     className="absolute inset-0 rounded-xl bg-brand-primary/20 border border-brand-primary/35 -z-10"
                   />
                 )}
-                <Icon className={`w-4 h-4 ${isActive ? 'text-brand-primary' : 'text-slate-400'}`} />
+                <Icon className={`w-4 h-4 ${isActive ? 'text-brand-primary' : 'text-fog-400'}`} />
                 <span className="text-[10px] font-semibold truncate max-w-full">
                   {tab.label === 'Explore Map' ? 'Map' : tab.label === 'Trust Center' ? 'Trust' : tab.label}
                 </span>
