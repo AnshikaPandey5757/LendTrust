@@ -8,6 +8,9 @@ export default defineConfig({
     allowedHosts: [
       'sb-3x7mxwtz1ocr.vercel.run',
       'premium-ui-redesign-lendtrust-cf83899befbda61b.v0.build',
+      // v0 sandbox preview hostnames change whenever the workspace is recreated
+      '.vercel.run',
+      '.v0.build',
     ],
     proxy: {
       '/api': {
